@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: radial-gradient(circle at 20% 0%, #241145 0%, #110922 48%, #090514 100%);
+    min-height: 100vh;
+  }
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes catchShake {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  20% { transform: translateX(-6px) rotate(-4deg); }
+  40% { transform: translateX(6px) rotate(4deg); }
+  60% { transform: translateX(-4px) rotate(-2deg); }
+  80% { transform: translateX(4px) rotate(2deg); }
+}
+
+@keyframes happyBounce {
+  0%, 100% { transform: translateY(0) scale(1); }
+  35% { transform: translateY(-12px) scale(1.06); }
+  65% { transform: translateY(-2px) scale(0.98); }
+}
+
+@keyframes starPulse {
+  0%, 100% { opacity: 0.45; transform: scale(0.96); }
+  50% { opacity: 0.9; transform: scale(1.04); }
+}
+
+@keyframes affectionFloatUp {
+  0% { opacity: 0; transform: translateY(14px) scale(0.85); }
+  20% { opacity: 1; transform: translateY(0px) scale(1.08); }
+  80% { opacity: 1; transform: translateY(-16px) scale(1); }
+  100% { opacity: 0; transform: translateY(-28px) scale(0.95); }
+}
+
+@keyframes confettiDrop {
+  0% { opacity: 0; transform: translateY(-20px) rotate(0deg) scale(0.7); }
+  20% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(160px) rotate(260deg) scale(1.1); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 3.4s ease-in-out infinite;
+}
+
+.animate-catch-shake {
+  animation: catchShake 0.48s ease-in-out 2;
+}
+
+.animate-happy-bounce {
+  animation: happyBounce 0.7s ease-in-out infinite;
+}
+
+.animate-star-pulse {
+  animation: starPulse 2.8s ease-in-out infinite;
+}
+
+.animate-affection-burst {
+  animation: affectionFloatUp 2.6s ease-out forwards;
+}
+
+.animate-confetti {
+  animation: confettiDrop 2.4s ease-out infinite;
+}
+
+/* Star-mist frosted veil over Chinese translation */
+.star-mist-blur {
+  filter: blur(8px);
+  user-select: none;
+  pointer-events: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 10, 31, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(192, 132, 252, 0.55);
+}

@@ -1,0 +1,131 @@
+{
+  "character": {
+    "id": "gemi",
+    "defaultName": "Gemi",
+    "masterTerm": "主人"
+  },
+  "categories": {
+    "greeting_morning": [
+      {
+        "id": "gm_01",
+        "expression": "idle_smile",
+        "pixelAnim": "px_idle",
+        "text": "早安主人！星象罗盘已经校准完毕，今天要一起去哪片文字遗迹探险喵？"
+      },
+      {
+        "id": "gm_02",
+        "expression": "curious_tilt",
+        "pixelAnim": "px_walk",
+        "text": "早上好呀~我刚在书架角落发现一篇超有意思的英文短篇，热可可也泡好了！"
+      }
+    ],
+    "greeting_night": [
+      {
+        "id": "gn_01",
+        "expression": "reading_focus",
+        "pixelAnim": "px_read",
+        "text": "深夜的星空书房最适合安静读长文啦，不过读完这篇记得早点休息喵~"
+      },
+      {
+        "id": "gn_02",
+        "expression": "sleepy_yawn",
+        "pixelAnim": "px_sleep",
+        "text": "呼哇……主人还没睡呀？那我打起精神，陪你再拆解最后一段星雾吧！"
+      }
+    ],
+    "reading_start": [
+      {
+        "id": "rs_01",
+        "expression": "idle_smile",
+        "pixelAnim": "px_walk",
+        "text": "出发！遇到生词直接点我就好，用结构提示完全不算偷看哦~"
+      },
+      {
+        "id": "rs_02",
+        "expression": "reading_focus",
+        "pixelAnim": "px_read",
+        "text": "记住咱们的探险约定：尽量先靠英文语境猜一猜，我就在旁边帮你记笔记！"
+      }
+    ],
+    "word_collected": [
+      {
+        "id": "wc_01",
+        "expression": "curious_tilt",
+        "pixelAnim": "px_happy",
+        "text": "好眼光！这个地道表达我已经用星光荧光笔标进你的手账啦~"
+      },
+      {
+        "id": "wc_02",
+        "expression": "reading_focus",
+        "pixelAnim": "px_read",
+        "text": "记下来咯！等它在下一篇长文里再次出现，主人肯定一眼就能认出它喵！"
+      }
+    ],
+    "free_peek_used": [
+      {
+        "id": "fp_01",
+        "expression": "curious_tilt",
+        "pixelAnim": "px_idle",
+        "text": "这次动用了“猫娘特许望远镜”，不算偷看哦~看懂这个长难句后继续冲鸭！"
+      }
+    ],
+    "peek_caught_light": [
+      {
+        "id": "pl_01",
+        "expression": "caught_squint",
+        "pixelAnim": "px_catch",
+        "text": "咦——？主人的眼神刚才是不是偷偷钻进星雾后面瞄译文了喵？我可都看见啦！"
+      },
+      {
+        "id": "pl_02",
+        "expression": "caught_squint",
+        "pixelAnim": "px_catch",
+        "text": "抓到啦！这片段落先给你盖一个小小猫爪印，下次不看译文重读一遍就能擦掉哦~"
+      }
+    ],
+    "peek_caught_medium": [
+      {
+        "id": "pm_01",
+        "expression": "caught_pout",
+        "pixelAnim": "px_catch",
+        "text": "哼哼，连续偷看被我逮个正着！今天的金宝箱先降级成银宝箱，这几个词我记进小本本啦！"
+      },
+      {
+        "id": "pm_02",
+        "expression": "caught_pout",
+        "pixelAnim": "px_catch",
+        "text": "不行不行，眼睛怎么老往中文上飘呀！罚你读完跟我把这几个短语再过一遍喵！"
+      }
+    ],
+    "peek_caught_heavy": [
+      {
+        "id": "ph_01",
+        "expression": "encouraging_warm",
+        "pixelAnim": "px_idle",
+        "text": "唔……看来这片遗迹的星雾对现在来说太浓了一点喵。没关系，我们先切到双语导览，过两天再来征服它！"
+      }
+    ],
+    "complete_clean_praise": [
+      {
+        "id": "cp_01",
+        "expression": "praise_sparkle",
+        "pixelAnim": "px_happy",
+        "text": "哇啊啊——零偷看纯英通关！主人的语感闪闪发光，星辉金宝箱和特级夸夸全部奉上喵！！"
+      },
+      {
+        "id": "cp_02",
+        "expression": "praise_sparkle",
+        "pixelAnim": "px_happy",
+        "text": "Spot on!! 一口气管够读完完全没揭星雾，我都想把尾巴摇成螺旋桨啦！太厉害了主人！"
+      }
+    ],
+    "paw_print_cleared": [
+      {
+        "id": "pc_01",
+        "expression": "praise_sparkle",
+        "pixelAnim": "px_happy",
+        "text": "呼呼~把之前留下的猫爪印全部擦干净啦！这才是真正的复仇通读，补发金宝箱奖励喵！"
+      }
+    ]
+  }
+}

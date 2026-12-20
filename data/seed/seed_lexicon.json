@@ -1,0 +1,674 @@
+[
+  {
+    "id": "stumble_upon",
+    "headword": "stumble upon",
+    "lemma": "stumble upon",
+    "kind": "phrasal_verb",
+    "phoneticUs": "/ˈstʌm.bəl əˈpɑːn/",
+    "cefr": "B2",
+    "tags": ["spoken", "narrative", "ielts"],
+    "inflections": ["stumbled upon", "stumbling upon", "stumbles upon"],
+    "senses": [
+      {
+        "pos": "phr. v.",
+        "zh": "偶然发现；无意中撞见",
+        "en": "to discover something or meet someone unexpectedly",
+        "register": "neutral",
+        "notes": "比 find by chance 更有画面感和故事感，常用于探索、阅读或研究场景。"
+      }
+    ],
+    "collocations": ["stumble upon a hidden gem", "stumble upon a clue", "stumble upon an old diary"],
+    "exampleIds": []
+  },
+  {
+    "id": "take_for_granted",
+    "headword": "take ... for granted",
+    "lemma": "take for granted",
+    "kind": "idiom",
+    "phoneticUs": "/teɪk fɔːr ˈɡræn.tɪd/",
+    "cefr": "B2",
+    "tags": ["spoken", "essay", "cet6", "ielts"],
+    "inflections": ["took for granted", "taken for granted", "taking for granted"],
+    "senses": [
+      {
+        "pos": "idiom",
+        "zh": "把……视为理所当然；不知珍惜",
+        "en": "to value someone or something too lightly because you assume they will always be there",
+        "register": "neutral",
+        "notes": "宾语常夹在 take 与 for granted 之间，如 take quiet moments for granted。"
+      }
+    ],
+    "collocations": ["take freedom for granted", "take it for granted that"],
+    "exampleIds": []
+  },
+  {
+    "id": "come_to_terms_with",
+    "headword": "come to terms with",
+    "lemma": "come to terms with",
+    "kind": "idiom",
+    "phoneticUs": "/kʌm tuː tɜːrmz wɪð/",
+    "cefr": "C1",
+    "tags": ["essay", "literature", "ielts"],
+    "inflections": ["came to terms with", "coming to terms with", "comes to terms with"],
+    "senses": [
+      {
+        "pos": "idiom",
+        "zh": "逐渐接受（令人难过或棘手的现实）；与……和解",
+        "en": "to gradually accept a difficult, painful, or unfamiliar situation",
+        "register": "neutral",
+        "notes": "强调一个心理调适的过程，而不是立刻欣然同意。"
+      }
+    ],
+    "collocations": ["come to terms with uncertainty", "come to terms with failure"],
+    "exampleIds": []
+  },
+  {
+    "id": "boil_down_to",
+    "headword": "boil down to",
+    "lemma": "boil down to",
+    "kind": "phrasal_verb",
+    "phoneticUs": "/bɔɪl daʊn tuː/",
+    "cefr": "B2",
+    "tags": ["spoken", "tech", "essay"],
+    "inflections": ["boils down to", "boiled down to"],
+    "senses": [
+      {
+        "pos": "phr. v.",
+        "zh": "归根结底在于；简化为（核心问题）",
+        "en": "to have something as the main or most basic reason or point",
+        "register": "informal",
+        "notes": "口语与科技评论极高频，用于一针见血地总结复杂现象。"
+      }
+    ],
+    "collocations": ["it all boils down to", "boil down to a simple trade-off"],
+    "exampleIds": []
+  },
+  {
+    "id": "worn_out",
+    "headword": "worn-out",
+    "lemma": "worn-out",
+    "kind": "collocation",
+    "phoneticUs": "/ˌwɔːrnˈaʊt/",
+    "cefr": "B1",
+    "tags": ["spoken", "daily"],
+    "inflections": [],
+    "senses": [
+      {
+        "pos": "adj.",
+        "zh": "磨损不堪的；破旧的；（人）精疲力竭的",
+        "en": "damaged from heavy use, or extremely tired",
+        "register": "neutral",
+        "notes": "作定语修饰物品常带连字符（a worn-out map），作表语形容人常不带连字符（feel worn out）。"
+      }
+    ],
+    "collocations": ["a worn-out map", "worn-out leather", "feel completely worn out"],
+    "exampleIds": []
+  },
+  {
+    "id": "serendipity",
+    "headword": "serendipity",
+    "lemma": "serendipity",
+    "kind": "word",
+    "phoneticUs": "/ˌser.ənˈdɪp.ə.t̬i/",
+    "cefr": "C1",
+    "tags": ["literature", "culture", "gre"],
+    "inflections": ["serendipitous"],
+    "senses": [
+      {
+        "pos": "n.",
+        "zh": "意外发现珍宝的运气；不期而遇的美好巧合",
+        "en": "the occurrence of finding valuable or pleasant things purely by chance",
+        "register": "literary",
+        "notes": "比 coincidence 更具浪漫与惊喜色彩，常用于书店淘书、旅行或科学意外发现。"
+      }
+    ],
+    "collocations": ["pure serendipity", "a moment of serendipity", "leave room for serendipity"],
+    "exampleIds": []
+  },
+  {
+    "id": "curate",
+    "headword": "curate",
+    "lemma": "curate",
+    "kind": "word",
+    "phoneticUs": "/ˈkjʊr.eɪt/",
+    "cefr": "B2",
+    "tags": ["culture", "tech", "modern"],
+    "inflections": ["curated", "curating", "curates", "curator"],
+    "senses": [
+      {
+        "pos": "v.",
+        "zh": "精心挑选并组织（内容、展览、书单等）；策展",
+        "en": "to carefully select, organize, and present items or information",
+        "register": "neutral",
+        "notes": "现代英语中已从博物馆策展延伸到歌单、书单、信息流精选。"
+      }
+    ],
+    "collocations": ["carefully curated", "curate a reading list", "curate an exhibition"],
+    "exampleIds": []
+  },
+  {
+    "id": "tangible",
+    "headword": "tangible",
+    "lemma": "tangible",
+    "kind": "word",
+    "phoneticUs": "/ˈtæn.dʒə.bəl/",
+    "cefr": "B2",
+    "tags": ["essay", "ielts", "business"],
+    "inflections": ["tangibly", "intangible"],
+    "senses": [
+      {
+        "pos": "adj.",
+        "zh": "有形的；触手可及的；实实在在的",
+        "en": "real and able to be touched, or clear and definite enough to measure",
+        "register": "formal",
+        "notes": "既可指物理上的可触摸（tangible book），也可指抽象成果的实际感（tangible progress）。"
+      }
+    ],
+    "collocations": ["tangible benefits", "tangible progress", "a tangible sense of relief"],
+    "exampleIds": []
+  },
+  {
+    "id": "immerse",
+    "headword": "immerse",
+    "lemma": "immerse",
+    "kind": "word",
+    "phoneticUs": "/ɪˈmɜːrs/",
+    "cefr": "B2",
+    "tags": ["ielts", "learning", "culture"],
+    "inflections": ["immersed", "immersing", "immersion", "immersive"],
+    "senses": [
+      {
+        "pos": "v.",
+        "zh": "使沉浸于；潜心投入",
+        "en": "to become completely involved in an activity or environment",
+        "register": "neutral",
+        "notes": "高频搭配为 immerse oneself in sth 或 be immersed in sth。"
+      }
+    ],
+    "collocations": ["immerse yourself in", "deeply immersed in", "language immersion"],
+    "exampleIds": []
+  },
+  {
+    "id": "detour",
+    "headword": "detour",
+    "lemma": "detour",
+    "kind": "word",
+    "phoneticUs": "/ˈdiː.tʊr/",
+    "cefr": "B1",
+    "tags": ["travel", "daily", "narrative"],
+    "inflections": ["detours", "detoured"],
+    "senses": [
+      {
+        "pos": "n.",
+        "zh": "绕路；迂回；临时改变路线（引申为偏离主线的插曲）",
+        "en": "a longer or alternative route taken to avoid something or explore something interesting",
+        "register": "neutral",
+        "notes": "常用搭配 make/take a detour。"
+      }
+    ],
+    "collocations": ["make a detour", "a worthwhile detour", "take a scenic detour"],
+    "exampleIds": []
+  },
+  {
+    "id": "cognitive_load",
+    "headword": "cognitive load",
+    "lemma": "cognitive load",
+    "kind": "collocation",
+    "phoneticUs": "/ˈkɑːɡ.nə.t̬ɪv loʊd/",
+    "cefr": "C1",
+    "tags": ["psychology", "tech", "academic"],
+    "inflections": [],
+    "senses": [
+      {
+        "pos": "n. phr.",
+        "zh": "认知负荷（大脑工作记忆同时处理信息的压力）",
+        "en": "the amount of mental effort being used in working memory at one time",
+        "register": "formal",
+        "notes": "心理学、产品设计与二语习得领域核心术语。"
+      }
+    ],
+    "collocations": ["reduce cognitive load", "heavy cognitive load", "cognitive overload"],
+    "exampleIds": []
+  },
+  {
+    "id": "nuance",
+    "headword": "nuance",
+    "lemma": "nuance",
+    "kind": "word",
+    "phoneticUs": "/ˈnuː.ɑːns/",
+    "cefr": "C1",
+    "tags": ["essay", "ielts", "gre", "language"],
+    "inflections": ["nuances", "nuanced"],
+    "senses": [
+      {
+        "pos": "n.",
+        "zh": "细微差别；微妙的言外之意",
+        "en": "a subtle difference in meaning, tone, expression, or feeling",
+        "register": "formal",
+        "notes": "形容词 nuanced 表示“细腻的、富有层次感的”。"
+      }
+    ],
+    "collocations": ["subtle nuances", "capture the nuance", "a nuanced understanding"],
+    "exampleIds": []
+  },
+  {
+    "id": "friction",
+    "headword": "friction",
+    "lemma": "friction",
+    "kind": "word",
+    "phoneticUs": "/ˈfrɪk.ʃən/",
+    "cefr": "B2",
+    "tags": ["tech", "psychology", "business"],
+    "inflections": ["frictionless"],
+    "senses": [
+      {
+        "pos": "n.",
+        "zh": "摩擦；阻力；（引申）操作门槛或人际隔阂",
+        "en": "resistance when two surfaces move against each other, or small obstacles that slow an action down",
+        "register": "neutral",
+        "notes": "在行为心理学与产品设计中，good friction / healthy friction 指刻意设置的良性阻力（如防偷看长按）。"
+      }
+    ],
+    "collocations": ["healthy friction", "remove friction", "social friction"],
+    "exampleIds": []
+  },
+  {
+    "id": "shortcut",
+    "headword": "shortcut",
+    "lemma": "shortcut",
+    "kind": "word",
+    "phoneticUs": "/ˈʃɔːrt.kʌt/",
+    "cefr": "B1",
+    "tags": ["daily", "tech", "learning"],
+    "inflections": ["shortcuts"],
+    "senses": [
+      {
+        "pos": "n.",
+        "zh": "捷径；近路；快捷键",
+        "en": "a quicker or easier way of getting somewhere or achieving something",
+        "register": "neutral",
+        "notes": "搭配 take a shortcut（走捷径）；mental shortcut（大脑思维捷径）。"
+      }
+    ],
+    "collocations": ["take a shortcut", "mental shortcut", "no shortcut to fluency"],
+    "exampleIds": []
+  },
+  {
+    "id": "resilient",
+    "headword": "resilient",
+    "lemma": "resilient",
+    "kind": "word",
+    "phoneticUs": "/rɪˈzɪl.jənt/",
+    "cefr": "B2",
+    "tags": ["ielts", "essay", "psychology"],
+    "inflections": ["resilience", "resiliently"],
+    "senses": [
+      {
+        "pos": "adj.",
+        "zh": "有韧性的；能迅速恢复元气的",
+        "en": "able to recover quickly from difficulties, setbacks, or change",
+        "register": "neutral",
+        "notes": "可用于形容心理素质、记忆痕迹或生态系统。"
+      }
+    ],
+    "collocations": ["remarkably resilient", "resilient memory", "build resilience"],
+    "exampleIds": []
+  },
+  {
+    "id": "off_the_beaten_path",
+    "headword": "off the beaten path",
+    "lemma": "off the beaten path",
+    "kind": "idiom",
+    "phoneticUs": "/ˌɔːf ðə ˌbiː.tən ˈpæθ/",
+    "cefr": "B2",
+    "tags": ["travel", "spoken", "culture"],
+    "inflections": [],
+    "senses": [
+      {
+        "pos": "idiom",
+        "zh": "人迹罕至的；小众不落俗套的",
+        "en": "in a place or direction that few people visit; unconventional",
+        "register": "neutral",
+        "notes": "英式英语也常说 off the beaten track，探险与旅行写作极其常用。"
+      }
+    ],
+    "collocations": ["wander off the beaten path", "places off the beaten path"],
+    "exampleIds": []
+  },
+  {
+    "id": "pay_off",
+    "headword": "pay off",
+    "lemma": "pay off",
+    "kind": "phrasal_verb",
+    "phoneticUs": "/peɪ ɔːf/",
+    "cefr": "B1",
+    "tags": ["spoken", "daily", "ielts"],
+    "inflections": ["paid off", "paying off", "pays off"],
+    "senses": [
+      {
+        "pos": "phr. v.",
+        "zh": "取得回报；没有白费；（熟词僻义）还清债务",
+        "en": "to bring good results after effort or patience",
+        "register": "neutral",
+        "notes": "做“取得回报”讲时是不及物动词，主语通常是努力、耐心或策略。"
+      }
+    ],
+    "collocations": ["patience pays off", "hard work eventually paid off", "pay off in the long run"],
+    "exampleIds": []
+  },
+  {
+    "id": "fleeting",
+    "headword": "fleeting",
+    "lemma": "fleeting",
+    "kind": "word",
+    "phoneticUs": "/ˈfliː.t̬ɪŋ/",
+    "cefr": "C1",
+    "tags": ["literature", "gre", "essay"],
+    "inflections": ["fleetingly"],
+    "senses": [
+      {
+        "pos": "adj.",
+        "zh": "转瞬即逝的；短暂的",
+        "en": "lasting for only a very short time",
+        "register": "literary",
+        "notes": "常修饰 glimpse（一瞥）、moment（片刻）、impression（印象）。"
+      }
+    ],
+    "collocations": ["a fleeting glimpse", "fleeting moments", "a fleeting sense of doubt"],
+    "exampleIds": []
+  },
+  {
+    "id": "anchor",
+    "headword": "anchor",
+    "lemma": "anchor",
+    "kind": "word",
+    "phoneticUs": "/ˈæŋ.kɚ/",
+    "cefr": "B2",
+    "tags": ["narrative", "psychology", "熟词僻义"],
+    "inflections": ["anchored", "anchoring", "anchors"],
+    "senses": [
+      {
+        "pos": "v.",
+        "zh": "（熟词僻义）使扎根；把……牢牢锚定在（语境/记忆中）",
+        "en": "to fix or ground something firmly so it stays stable",
+        "register": "neutral",
+        "notes": "不只是名词“船锚”或“主播”，作动词表达“牢牢扎根于某事”非常地道。"
+      }
+    ],
+    "collocations": ["anchor a word in memory", "anchored in reality", "emotional anchor"],
+    "exampleIds": []
+  },
+  {
+    "id": "unravel",
+    "headword": "unravel",
+    "lemma": "unravel",
+    "kind": "word",
+    "phoneticUs": "/ʌnˈræv.əl/",
+    "cefr": "C1",
+    "tags": ["literature", "news", "mystery"],
+    "inflections": ["unraveled", "unraveling", "unravels"],
+    "senses": [
+      {
+        "pos": "v.",
+        "zh": "解开（谜团、复杂线索）；（计划/秩序）分崩离析",
+        "en": "to solve a mystery or complex puzzle, or to begin to fail and fall apart",
+        "register": "neutral",
+        "notes": "双向熟词僻义：解开谜团是正向（unravel a mystery），计划瓦解是负向（the plan unraveled）。"
+      }
+    ],
+    "collocations": ["unravel a mystery", "unravel a tangled sentence", "begin to unravel"],
+    "exampleIds": []
+  },
+  {
+    "id": "get_the_hang_of",
+    "headword": "get the hang of",
+    "lemma": "get the hang of",
+    "kind": "idiom",
+    "phoneticUs": "/ɡet ðə hæŋ ʌv/",
+    "cefr": "B1",
+    "tags": ["spoken", "daily", "learning"],
+    "inflections": ["got the hang of", "getting the hang of", "gets the hang of"],
+    "senses": [
+      {
+        "pos": "idiom",
+        "zh": "摸到门道；掌握窍门",
+        "en": "to learn the right way to do something after some practice",
+        "register": "informal",
+        "notes": "非常地道的日常口语，比 master 更轻松自然。"
+      }
+    ],
+    "collocations": ["get the hang of it", "quickly get the hang of reading"],
+    "exampleIds": []
+  },
+  {
+    "id": "read_between_the_lines",
+    "headword": "read between the lines",
+    "lemma": "read between the lines",
+    "kind": "idiom",
+    "phoneticUs": "/riːd bɪˈtwiːn ðə laɪnz/",
+    "cefr": "B2",
+    "tags": ["spoken", "reading", "ielts"],
+    "inflections": ["reading between the lines"],
+    "senses": [
+      {
+        "pos": "idiom",
+        "zh": "读懂言外之意；体会字里行间的潜台词",
+        "en": "to understand a hidden or implied meaning that is not stated directly",
+        "register": "neutral",
+        "notes": "阅读随笔、文学与职场邮件的高频地道表达。"
+      }
+    ],
+    "collocations": ["learn to read between the lines"],
+    "exampleIds": []
+  },
+  {
+    "id": "in_the_long_run",
+    "headword": "in the long run",
+    "lemma": "in the long run",
+    "kind": "idiom",
+    "phoneticUs": "/ɪn ðə lɔːŋ rʌn/",
+    "cefr": "B1",
+    "tags": ["spoken", "essay", "cet6"],
+    "inflections": [],
+    "senses": [
+      {
+        "pos": "idiom",
+        "zh": "从长远来看；归根结底在未来",
+        "en": "over a long period of time in the future, rather than immediately",
+        "register": "neutral",
+        "notes": "常与 pay off、save time、matter 搭配使用。"
+      }
+    ],
+    "collocations": ["pay off in the long run", "better in the long run"],
+    "exampleIds": []
+  },
+  {
+    "id": "cut_corners",
+    "headword": "cut corners",
+    "lemma": "cut corners",
+    "kind": "idiom",
+    "phoneticUs": "/kʌt ˈkɔːr.nɚz/",
+    "cefr": "B2",
+    "tags": ["spoken", "business", "tech"],
+    "inflections": ["cutting corners"],
+    "senses": [
+      {
+        "pos": "idiom",
+        "zh": "偷工减料；图省事走捷径而牺牲质量",
+        "en": "to do something in the easiest or cheapest way, often lowering quality",
+        "register": "informal",
+        "notes": "带有贬义色彩，强调省略了本不该省的步骤。"
+      }
+    ],
+    "collocations": ["refuse to cut corners", "cut corners on safety"],
+    "exampleIds": []
+  },
+  {
+    "id": "catch_on",
+    "headword": "catch on",
+    "lemma": "catch on",
+    "kind": "phrasal_verb",
+    "phoneticUs": "/kætʃ ɑːn/",
+    "cefr": "B2",
+    "tags": ["spoken", "tech", "culture"],
+    "inflections": ["caught on", "catching on", "catches on"],
+    "senses": [
+      {
+        "pos": "phr. v.",
+        "zh": "流行起来；风靡；（熟词僻义）突然恍然大悟、听懂",
+        "en": "to become popular, or to finally understand what is happening",
+        "register": "informal",
+        "notes": "两种义项都极常用：The trend caught on quickly / She caught on immediately。"
+      }
+    ],
+    "collocations": ["quickly catch on", "catch on to the joke"],
+    "exampleIds": []
+  },
+  {
+    "id": "wear_off",
+    "headword": "wear off",
+    "lemma": "wear off",
+    "kind": "phrasal_verb",
+    "phoneticUs": "/wer ɔːf/",
+    "cefr": "B2",
+    "tags": ["spoken", "daily", "psychology"],
+    "inflections": ["wore off", "worn off", "wearing off", "wears off"],
+    "senses": [
+      {
+        "pos": "phr. v.",
+        "zh": "（新鲜感、药效、热情等）逐渐消退",
+        "en": "to gradually disappear or lose its effect over time",
+        "register": "neutral",
+        "notes": "高频搭配：once the novelty wears off（一旦新鲜感消退）。"
+      }
+    ],
+    "collocations": ["the novelty wears off", "the caffeine wore off"],
+    "exampleIds": []
+  },
+  {
+    "id": "second_nature",
+    "headword": "second nature",
+    "lemma": "second nature",
+    "kind": "collocation",
+    "phoneticUs": "/ˌsek.ənd ˈneɪ.tʃɚ/",
+    "cefr": "B2",
+    "tags": ["spoken", "learning", "ielts"],
+    "inflections": [],
+    "senses": [
+      {
+        "pos": "n. phr.",
+        "zh": "第二天性；习以为常的本能",
+        "en": "a habit or skill done so often that it feels automatic and effortless",
+        "register": "neutral",
+        "notes": "常用句型：become / feel second nature to someone。"
+      }
+    ],
+    "collocations": ["become second nature", "feel second nature to"],
+    "exampleIds": []
+  },
+  {
+    "id": "pull_off",
+    "headword": "pull off",
+    "lemma": "pull off",
+    "kind": "phrasal_verb",
+    "phoneticUs": "/pʊl ɔːf/",
+    "cefr": "B2",
+    "tags": ["spoken", "narrative"],
+    "inflections": ["pulled off", "pulling off", "pulls off"],
+    "senses": [
+      {
+        "pos": "phr. v.",
+        "zh": "（克服困难）成功做到；漂亮地完成",
+        "en": "to succeed in achieving something difficult or impressive",
+        "register": "informal",
+        "notes": "口语极高频：I can't believe you pulled it off!"
+      }
+    ],
+    "collocations": ["pull off a miracle", "pull off an ambitious project"],
+    "exampleIds": []
+  },
+  {
+    "id": "ubiquitous",
+    "headword": "ubiquitous",
+    "lemma": "ubiquitous",
+    "kind": "word",
+    "phoneticUs": "/juːˈbɪk.wə.t̬əs/",
+    "cefr": "C1",
+    "tags": ["tech", "essay", "gre", "ielts"],
+    "inflections": ["ubiquity"],
+    "senses": [
+      {
+        "pos": "adj.",
+        "zh": "无处不在的；随处可见的",
+        "en": "seeming to be everywhere at the same time",
+        "register": "formal",
+        "notes": "科技评论与外刊高频词，常形容智能手机、咖啡店、算法等。"
+      }
+    ],
+    "collocations": ["become ubiquitous", "ubiquitous presence"],
+    "exampleIds": []
+  },
+  {
+    "id": "compelling",
+    "headword": "compelling",
+    "lemma": "compelling",
+    "kind": "word",
+    "phoneticUs": "/kəmˈpel.ɪŋ/",
+    "cefr": "B2",
+    "tags": ["essay", "literature", "ielts"],
+    "inflections": ["compel", "compelled"],
+    "senses": [
+      {
+        "pos": "adj.",
+        "zh": "扣人心弦的；极具说服力的",
+        "en": "holding your attention powerfully, or very convincing",
+        "register": "formal",
+        "notes": "既可夸故事好看（a compelling story），也可夸论点有力（a compelling argument）。"
+      }
+    ],
+    "collocations": ["a compelling story", "a compelling reason", "compelling evidence"],
+    "exampleIds": []
+  },
+  {
+    "id": "silver_lining",
+    "headword": "silver lining",
+    "lemma": "silver lining",
+    "kind": "idiom",
+    "phoneticUs": "/ˌsɪl.vɚ ˈlaɪ.nɪŋ/",
+    "cefr": "B2",
+    "tags": ["spoken", "daily", "culture"],
+    "inflections": [],
+    "senses": [
+      {
+        "pos": "idiom",
+        "zh": "乌云背后的银边；困境中的一线希望/意外好处",
+        "en": "an advantage or hopeful sign hidden inside an unpleasant situation",
+        "register": "neutral",
+        "notes": "源自谚语 Every cloud has a silver lining。"
+      }
+    ],
+    "collocations": ["find the silver lining", "a hidden silver lining"],
+    "exampleIds": []
+  },
+  {
+    "id": "threshold",
+    "headword": "threshold",
+    "lemma": "threshold",
+    "kind": "word",
+    "phoneticUs": "/ˈθreʃ.hoʊld/",
+    "cefr": "C1",
+    "tags": ["science", "essay", "literature"],
+    "inflections": ["thresholds"],
+    "senses": [
+      {
+        "pos": "n.",
+        "zh": "门槛；临界点；开端",
+        "en": "the level at which something starts to happen, or the entrance to a new phase",
+        "register": "formal",
+        "notes": "高频搭配：cross the threshold（跨过门槛）、on the threshold of（正值……的开端）。"
+      }
+    ],
+    "collocations": ["cross a threshold", "on the threshold of discovery", "pain threshold"],
+    "exampleIds": []
+  }
+]

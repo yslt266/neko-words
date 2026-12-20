@@ -1,0 +1,236 @@
+[
+  {
+    "id": "ex_001",
+    "en": "While wandering through an alley in Kyoto, we stumbled upon a tiny secondhand bookshop that smelled of cedar and rain.",
+    "zh": "在京都的一条小巷闲逛时，我们偶然撞见了一家弥漫着雪松与雨水气息的小二手书店。",
+    "cefr": "B2",
+    "contextTag": "fiction",
+    "source": "curated",
+    "lexemeIds": ["stumble_upon"]
+  },
+  {
+    "id": "ex_002",
+    "en": "Researchers sometimes stumble upon their biggest breakthroughs while trying to fix an unrelated bug.",
+    "zh": "研究者有时会在修复一个毫不相干的故障时，意外撞上自己最大的突破。",
+    "cefr": "B2",
+    "contextTag": "tech",
+    "source": "curated",
+    "lexemeIds": ["stumble_upon"]
+  },
+  {
+    "id": "ex_003",
+    "en": "I stumbled upon this podcast last week, and now I can't stop listening to it on my commute.",
+    "zh": "我上周偶然刷到这个播客，现在通勤路上根本停不下来。",
+    "cefr": "B1",
+    "contextTag": "dialogue",
+    "source": "curated",
+    "lexemeIds": ["stumble_upon"]
+  },
+  {
+    "id": "ex_004",
+    "en": "We tend to take clean drinking water for granted until a storm knocks out the local supply.",
+    "zh": "在暴风雨切断当地供水之前，我们往往把干净的饮用水视为理所当然。",
+    "cefr": "B2",
+    "contextTag": "news",
+    "source": "curated",
+    "lexemeIds": ["take_for_granted"]
+  },
+  {
+    "id": "ex_005",
+    "en": "Never take a good reading partner for granted—someone who listens patiently makes every story richer.",
+    "zh": "千万别把一位好共读伙伴当成理所当然——愿意耐心倾听的人会让每个故事都更丰满。",
+    "cefr": "B2",
+    "contextTag": "daily",
+    "source": "curated",
+    "lexemeIds": ["take_for_granted"]
+  },
+  {
+    "id": "ex_006",
+    "en": "After moving abroad, it took him nearly a year to come to terms with feeling like a beginner again.",
+    "zh": "移居海外后，他花了近一年才逐渐接受自己重新变成“新手”的落差感。",
+    "cefr": "C1",
+    "contextTag": "daily",
+    "source": "curated",
+    "lexemeIds": ["come_to_terms_with"]
+  },
+  {
+    "id": "ex_007",
+    "en": "Every fluent reader eventually comes to terms with ambiguity—you don't need to know every single word to follow a story.",
+    "zh": "每一位流利的阅读者最终都会与“模糊感”和解——你不必认识每一个词也能顺畅读懂故事。",
+    "cefr": "C1",
+    "contextTag": "academic",
+    "source": "curated",
+    "lexemeIds": ["come_to_terms_with"]
+  },
+  {
+    "id": "ex_008",
+    "en": "In the end, building a lasting habit boils down to making the first two minutes feel effortless.",
+    "zh": "归根结底，养成一个持久的习惯，关键在于让最初的两分钟毫无压力。",
+    "cefr": "B2",
+    "contextTag": "daily",
+    "source": "curated",
+    "lexemeIds": ["boil_down_to"]
+  },
+  {
+    "id": "ex_009",
+    "en": "The debate over software design often boils down to a trade-off between speed and clarity.",
+    "zh": "关于软件设计的争论，归根结底往往是在速度与清晰度之间做权衡。",
+    "cefr": "B2",
+    "contextTag": "tech",
+    "source": "curated",
+    "lexemeIds": ["boil_down_to"]
+  },
+  {
+    "id": "ex_010",
+    "en": "Opening a random library book and finding a pressed autumn leaf inside felt like pure serendipity.",
+    "zh": "随手翻开一本图书馆的书，却在里面发现一片压干的秋叶，那种感觉纯粹是意外之喜。",
+    "cefr": "C1",
+    "contextTag": "fiction",
+    "source": "curated",
+    "lexemeIds": ["serendipity"]
+  },
+  {
+    "id": "ex_011",
+    "en": "Algorithmic feeds are efficient, yet they rarely leave room for the serendipity of browsing physical shelves.",
+    "zh": "算法推荐流固然高效，却很少留出逛实体书架时那种不期而遇的惊喜空间。",
+    "cefr": "C1",
+    "contextTag": "news",
+    "source": "curated",
+    "lexemeIds": ["serendipity"]
+  },
+  {
+    "id": "ex_012",
+    "en": "Adding a tiny bit of healthy friction—like hiding translations behind a veil—stops your eyes from taking the easy shortcut.",
+    "zh": "加入一点点良性阻力——比如把译文藏在薄雾后面——能防止眼睛本能地走捷径。",
+    "cefr": "B2",
+    "contextTag": "tech",
+    "source": "curated",
+    "lexemeIds": ["friction", "shortcut"]
+  },
+  {
+    "id": "ex_013",
+    "en": "When you anchor a new phrase inside a vivid story, the memory becomes far more resilient than a bare flashcard.",
+    "zh": "当你把一个新短语牢牢锚定在生动的故事里时，这段记忆会比干巴巴的词卡顽强得多。",
+    "cefr": "B2",
+    "contextTag": "academic",
+    "source": "curated",
+    "lexemeIds": ["anchor", "resilient"]
+  },
+  {
+    "id": "ex_014",
+    "en": "Don't worry if progress feels invisible this week; quiet daily reading always pays off in the long run.",
+    "zh": "别担心这周进步看起来不明显；日复一日安静阅读的积累，从长远来看总会开花结果。",
+    "cefr": "B1",
+    "contextTag": "dialogue",
+    "source": "curated",
+    "lexemeIds": ["pay_off", "in_the_long_run"]
+  },
+  {
+    "id": "ex_015",
+    "en": "Slowing down to unravel a tangled sentence often reveals nuances that a quick translation completely flattens.",
+    "zh": "放慢脚步去拆解一个错综复杂的长句，往往能发现那些被快速翻译彻底抹平的微妙意味。",
+    "cefr": "C1",
+    "contextTag": "academic",
+    "source": "curated",
+    "lexemeIds": ["unravel", "nuance"]
+  },
+  {
+    "id": "ex_016",
+    "en": "Our best travel memories came from taking a spontaneous detour off the beaten path.",
+    "zh": "我们最棒的旅行记忆，都来自那次心血来潮、偏离常规路线的小众绕行。",
+    "cefr": "B2",
+    "contextTag": "daily",
+    "source": "curated",
+    "lexemeIds": ["detour", "off_the_beaten_path"]
+  },
+  {
+    "id": "ex_017",
+    "en": "Reading unadapted essays felt intimidating at first, but after two weeks I finally got the hang of it.",
+    "zh": "起初读原版随笔挺让人发怵的，但两周之后我终于摸到门道了。",
+    "cefr": "B1",
+    "contextTag": "dialogue",
+    "source": "curated",
+    "lexemeIds": ["get_the_hang_of"]
+  },
+  {
+    "id": "ex_018",
+    "en": "Her email sounded polite on the surface, yet anyone reading between the lines could sense her frustration.",
+    "zh": "她的邮件表面上听起来很客气，但只要体会字里行间的言外之意，就能察觉到她的不满。",
+    "cefr": "B2",
+    "contextTag": "daily",
+    "source": "curated",
+    "lexemeIds": ["read_between_the_lines"]
+  },
+  {
+    "id": "ex_019",
+    "en": "Cutting corners on foundational research almost always creates expensive surprises later.",
+    "zh": "在基础调研上偷工减料，日后几乎总会带来代价高昂的意外。",
+    "cefr": "B2",
+    "contextTag": "tech",
+    "source": "curated",
+    "lexemeIds": ["cut_corners"]
+  },
+  {
+    "id": "ex_020",
+    "en": "Silent reading clubs have caught on in dozens of cities as people crave cozy, screen-free evenings.",
+    "zh": "静默读书会在几十座城市风靡起来，因为人们越来越渴望温馨又远离屏幕的夜晚。",
+    "cefr": "B2",
+    "contextTag": "news",
+    "source": "curated",
+    "lexemeIds": ["catch_on"]
+  },
+  {
+    "id": "ex_021",
+    "en": "Once the novelty of a flashy new app wears off, only genuine usefulness keeps people coming back.",
+    "zh": "一旦一款花哨新应用的新鲜感消退，唯有真正的好用才能留住用户不断回来。",
+    "cefr": "B2",
+    "contextTag": "tech",
+    "source": "curated",
+    "lexemeIds": ["wear_off"]
+  },
+  {
+    "id": "ex_022",
+    "en": "With only three people and a tight deadline, nobody thought they could pull off such a polished release.",
+    "zh": "人手只有三个、工期又这么紧，没人想到他们竟能漂亮地交付出这么精致的版本。",
+    "cefr": "B2",
+    "contextTag": "dialogue",
+    "source": "curated",
+    "lexemeIds": ["pull_off"]
+  },
+  {
+    "id": "ex_023",
+    "en": "Smartphone cameras have become so ubiquitous that almost every fleeting moment is archived instantly.",
+    "zh": "智能手机摄像头已变得如此无处不在，以至于几乎每一个转瞬即逝的瞬间都会被立刻存档。",
+    "cefr": "C1",
+    "contextTag": "news",
+    "source": "curated",
+    "lexemeIds": ["ubiquitous", "fleeting"]
+  },
+  {
+    "id": "ex_024",
+    "en": "Missing the last ferry was annoying, but the silver lining was watching the meteor shower from the quiet pier.",
+    "zh": "错过末班渡轮挺扫兴的，不过塞翁失马的是，我们在安静的码头看到了流星雨。",
+    "cefr": "B2",
+    "contextTag": "daily",
+    "source": "curated",
+    "lexemeIds": ["silver_lining"]
+  },
+  {
+    "id": "ex_025",
+    "en": "After months of steady reading, she stood on the threshold of thinking directly in English.",
+    "zh": "经过数月稳步阅读，她正站在直接用英语思考的门槛之上。",
+    "cefr": "C1",
+    "contextTag": "academic",
+    "source": "curated",
+    "lexemeIds": ["threshold"]
+  },
+  {
+    "id": "ex_026",
+    "en": "A compelling story makes you forget you are studying, which is why extensive reading works so well.",
+    "zh": "一个扣人心弦的故事会让你忘记自己正在学习，这正是广泛阅读如此有效的原因。",
+    "cefr": "B2",
+    "contextTag": "academic",
+    "source": "curated",
+    "lexemeIds": ["compelling"]
+  }
+]

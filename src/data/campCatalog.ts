@@ -1,0 +1,218 @@
+import type { ArticleCategory, CampItem } from '../types';
+
+export const CAMP_ITEMS: CampItem[] = [
+  {
+    id: 'star_lamp',
+    name: '星穹暖光台灯',
+    emoji: '🪔',
+    imagePath: '/items/star_lamp.png',
+    cost: 0,
+    description: '照亮星空书房的第一盏紫罗兰星光灯，柔和护眼。',
+    lore: 'Gemi 搬进双子星语图书馆第一天点亮的灯，灯罩上刻着微小的星轨。',
+    category: 'furniture',
+    roomPos: { leftPct: 13, topPct: 49, widthPct: 9 },
+  },
+  {
+    id: 'cocoa_mug',
+    name: '肉桂热可可杯',
+    emoji: '☕',
+    imagePath: '/items/cocoa_mug.png',
+    cost: 50,
+    description: '散发暖甜香气的猫爪马克杯，深夜共读必备。',
+    lore: '每当主人一口气读完一整章，杯子里的棉花糖就会悄悄多出一颗。',
+    category: 'companion',
+    roomPos: { leftPct: 20, topPct: 51, widthPct: 5.5 },
+  },
+  {
+    id: 'ink_feather',
+    name: '星尘羽毛笔与墨水瓶',
+    emoji: '🪶',
+    imagePath: '/items/ink_feather.png',
+    cost: 70,
+    description: '用来批注地道搭配与精读笔记的星尘书桌文具。',
+    lore: '沾上深紫色星尘墨水写下的短语，仿佛能在记忆里多亮一倍时间。',
+    category: 'decor',
+    roomPos: { leftPct: 26, topPct: 50, widthPct: 7 },
+  },
+  {
+    id: 'brass_astrolabe',
+    name: '黄铜星象罗盘',
+    emoji: '🧭',
+    imagePath: '/items/brass_astrolabe.png',
+    cost: 80,
+    description: '探险必备！精准定位最契合你 i+1 难度的文字遗迹。',
+    lore: '指针不指向北方，而是永远指向最能点燃好奇心的那一页书。',
+    category: 'gear',
+    roomPos: { leftPct: 42.5, topPct: 51, widthPct: 6 },
+  },
+  {
+    id: 'star_fish_treat',
+    name: '特级星砂小鱼干罐',
+    emoji: '🐟',
+    imagePath: '/items/star_fish_treat.png',
+    cost: 90,
+    description: '装在玻璃罐里的微发光小鱼干，Gemi 的最爱零食。',
+    lore: '虽然买了它也不能买通 Gemi 放过偷看翻译，但她会开心得尾巴乱晃！',
+    category: 'companion',
+    roomPos: { leftPct: 55.5, topPct: 51, widthPct: 6 },
+  },
+  {
+    id: 'moon_plant',
+    name: '月光多肉盆栽',
+    emoji: '🪴',
+    imagePath: '/items/moon_plant.png',
+    cost: 95,
+    description: '摆在星海飘窗边的淡紫发光小绿植，生机勃勃。',
+    lore: '据说听着朗朗的英文朗读声，这盆月光蕨的叶子会越长越亮。',
+    category: 'decor',
+    roomPos: { leftPct: 49, topPct: 50, widthPct: 7 },
+  },
+  {
+    id: 'lavender_cushion',
+    name: '薰衣草云朵猫窝',
+    emoji: '🛏️',
+    imagePath: '/items/lavender_cushion.png',
+    cost: 120,
+    description: '软绵绵的紫粉渐变圆垫，像素小 Gemi 专属午睡角。',
+    lore: '蓬松得像一朵掉进图书馆的星云，摸上去还有淡淡薰衣草香。',
+    category: 'furniture',
+    roomPos: { leftPct: 54, topPct: 83, widthPct: 17 },
+  },
+  {
+    id: 'vintage_globe',
+    name: '语海复古地球仪',
+    emoji: '🌍',
+    imagePath: '/items/vintage_globe.png',
+    cost: 130,
+    description: '标着世界各地文化与传奇书店坐标的发光地球仪。',
+    lore: '轻轻拨动它，就能听见不同口音的英语故事在星海里回响。',
+    category: 'gear',
+    roomPos: { leftPct: 74, topPct: 68, widthPct: 10 },
+  },
+  {
+    id: 'tea_set',
+    name: '紫瓷午后花茶套组',
+    emoji: '🫖',
+    imagePath: '/items/tea_set.png',
+    cost: 135,
+    description: '适合周末长篇沉浸阅读的精致紫瓷茶壶与双人茶杯。',
+    lore: '一杯给主人，一杯给 Gemi（虽然猫猫只喝温牛奶）。',
+    category: 'companion',
+    roomPos: { leftPct: 34, topPct: 83, widthPct: 10 },
+  },
+  {
+    id: 'crystal_hourglass',
+    name: '流星紫晶沙漏',
+    emoji: '⏳',
+    imagePath: '/items/crystal_hourglass.png',
+    cost: 145,
+    description: '流淌着紫金色细沙的专注计时沙漏，陪你进入阅读心流。',
+    lore: '每翻转一次正好是十五分钟——最适合完成一篇 B2 泛读的黄金时长。',
+    category: 'gear',
+    roomPos: { leftPct: 36, topPct: 50.5, widthPct: 7 },
+  },
+  {
+    id: 'floating_shelf',
+    name: '浮空紫晶书架',
+    emoji: '📚',
+    imagePath: '/items/floating_shelf.png',
+    cost: 160,
+    description: '悬浮着魔法典籍与紫水晶的书架，归档你的已学表达。',
+    lore: '你每征服一篇新文章，书架上就会自动多出一本烫金书脊的精装书。',
+    category: 'furniture',
+    roomPos: { leftPct: 12, topPct: 29, widthPct: 12 },
+  },
+  {
+    id: 'adventurer_banner',
+    name: '探险家星图挂毯',
+    emoji: '🗺️',
+    imagePath: '/items/adventurer_banner.png',
+    cost: 170,
+    description: '挂在书房墙面的深紫织锦星图，记录探险足迹。',
+    lore: '上面用金线绣着港湾书店、科技穹顶与古典庄园的古老航路。',
+    category: 'decor',
+    roomPos: { leftPct: 88, topPct: 29, widthPct: 10 },
+  },
+  {
+    id: 'music_box',
+    name: '双子星发条八音盒',
+    emoji: '🎼',
+    imagePath: '/items/music_box.png',
+    cost: 185,
+    description: '拧上发条便会旋转出星星投影的精致音乐盒。',
+    lore: '旋律轻柔得像雨夜翻书的沙沙声，总能抚平读长难句时的焦虑。',
+    category: 'decor',
+    roomPos: { leftPct: 68, topPct: 85, widthPct: 8 },
+  },
+  {
+    id: 'cat_tree',
+    name: '星月木质猫爬架',
+    emoji: '🏰',
+    imagePath: '/items/cat_tree.png',
+    cost: 195,
+    description: '挂着发光星星吊球的暖木猫爬架，满足猫娘攀爬天性。',
+    lore: 'Gemi 偶尔会爬到最高层，居高临下监督主人有没有偷偷揭开星雾！',
+    category: 'furniture',
+    roomPos: { leftPct: 87, topPct: 65, widthPct: 17 },
+  },
+  {
+    id: 'gramophone',
+    name: '黄铜黑胶留声机',
+    emoji: '📻',
+    imagePath: '/items/gramophone.png',
+    cost: 210,
+    description: '播放温暖 Lo-fi 轻音乐与英美广播的复古留声机。',
+    lore: '转动的黑胶唱片里藏着来自世界各地的真实语音片段。',
+    category: 'furniture',
+    roomPos: { leftPct: 12, topPct: 81, widthPct: 13 },
+  },
+  {
+    id: 'telescope',
+    name: '双子星观星望远镜',
+    emoji: '🔭',
+    imagePath: '/items/telescope.png',
+    cost: 240,
+    description: '星空书房的镇馆之宝，望向远方星海与未知篇章。',
+    lore: '透过镜片不仅能看见星座，还能看见主人一路积累起的词汇星河。',
+    category: 'gear',
+    roomPos: { leftPct: 65, topPct: 46.5, widthPct: 12 },
+  },
+];
+
+export const REGION_META: Record<string, { name: string; emoji: string; gradient: string }> = {
+  harbor_town: { name: '人文港湾', emoji: '⚓', gradient: 'from-violet-600/30 to-fuchsia-600/20' },
+  tech_dome: { name: '科技穹顶', emoji: '🔮', gradient: 'from-indigo-600/30 to-purple-600/20' },
+  classic_manor: { name: '古典庄园', emoji: '🏰', gradient: 'from-purple-700/30 to-pink-600/20' },
+  custom_island: { name: '私人藏宝岛', emoji: '🗺️', gradient: 'from-fuchsia-600/30 to-violet-600/20' },
+};
+
+export const CATEGORY_META: Record<ArticleCategory, { label: string; emoji: string }> = {
+  science: { label: '科技科普', emoji: '🔬' },
+  psychology: { label: '认知成长', emoji: '🧠' },
+  culture: { label: '文化生活', emoji: '☕' },
+  story: { label: '故事探险', emoji: '📖' },
+  custom: { label: '自定义导入', emoji: '🗺️' },
+};
+
+export const STREAK_MILESTONES = [
+  { target: 3, title: '星瞳见习生', bonusDust: 50, multiplierPct: 15 },
+  { target: 5, title: '无雾领航员', bonusDust: 100, multiplierPct: 30 },
+  { target: 10, title: '双子星大探险家', bonusDust: 250, multiplierPct: 50 },
+];
+
+export function getStreakProgress(streak: number) {
+  const next = STREAK_MILESTONES.find((m) => streak < m.target) ?? STREAK_MILESTONES[STREAK_MILESTONES.length - 1];
+  const prevTarget =
+    STREAK_MILESTONES.filter((m) => m.target <= streak).slice(-1)[0]?.target ?? 0;
+  const activeBonusPct = Math.min(50, streak * 10);
+  const progressPct =
+    streak >= next.target
+      ? 100
+      : Math.round(((streak - prevTarget) / Math.max(1, next.target - prevTarget)) * 100);
+  return {
+    next,
+    remaining: Math.max(0, next.target - streak),
+    activeBonusPct,
+    progressPct,
+  };
+}

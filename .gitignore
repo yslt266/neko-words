@@ -1,0 +1,25 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Large raw corpus downloads & duplicated build output
+# Run `python scripts/corpus_pipeline/fetch_sources.py` to re-fetch raw datasets.
+# Runtime data is already bundled in `public/data/`.
+data/raw/
+data/dist/
+
+# Local concept art backups / intermediate drafts
+assets/
+assets - 副本/

@@ -1,0 +1,880 @@
+[
+  {
+    "id": "art_b1_hidden_bookshop",
+    "titleEn": "A Scenic Detour to the Harbor Bookshop",
+    "titleZh": "绕道港湾旧书店的一次奇遇",
+    "regionId": "harbor_town",
+    "category": "story",
+    "cefr": "B1",
+    "topics": ["adventure", "books", "daily-life"],
+    "sourceType": "builtin_original",
+    "licenseNote": "Neko Words Original Graded Reader",
+    "nekoIntro": "主人！星象罗盘指向了港湾深处的一家旧书店喵！这篇是轻松的 B1 热身探险，试试一口气不揭开星雾读完吧~",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "Most travelers walk straight from the ferry dock to the main street, following bright signs and busy souvenir shops. Last autumn, however, a light rain encouraged us to make a detour down a quiet stone lane that led off the beaten path. Holding our umbrellas against the sea wind, we had no strict plan—only a worn-out paper map tucked inside a canvas bag.",
+        "zh": "大多数游客都会跟着明亮的指示牌和热闹的纪念品店，从渡轮码头径直走到主街。然而去年秋天，一场小雨促使我们临时绕道，拐进了一条偏离常规路线、安静的石头小巷。我们在海风中撑着雨伞，没有任何死板的计划——帆布包里只塞着一张磨旧了的纸质地图。",
+        "grammarHint": "Notice 'encouraged us to [make a detour down ... that led ...]' and how 'Holding our umbrellas...' describes the scene smoothly.",
+        "keyLexemeIds": ["detour", "off_the_beaten_path", "worn_out"]
+      },
+      {
+        "index": 1,
+        "en": "Halfway up the hill, we stumbled upon a small blue bookshop that never showed up on any phone map. A little bell rang softly as we pushed the door open, revealing tall wooden shelves carefully curated by mood rather than sales rank. Instead of loud bestseller displays, handwritten notes hung from strings, giving playful hints about the stories inside each book.",
+        "zh": "走到半坡时，我们偶然撞见了一家蓝色小书店，它在任何手机地图上都没显示。推开门时，小铃铛轻声作响，映入眼帘的是高大的木质书架——它们并非按销量排名摆放，而是按阅读心情精心策展的。这里没有喧闹的畅销书展台，取而代之的是细绳上垂着的手写小纸条，俏皮地提示着每本书里的故事。",
+        "grammarHint": "Compare the two halves of sentence 3: 'Instead of [loud bestseller displays], [handwritten notes] hung from strings, giving playful hints...'.",
+        "keyLexemeIds": ["stumble_upon", "curate"]
+      },
+      {
+        "index": 2,
+        "en": "Inside, time seemed to slow down. A sleepy cat curled beside a warm kettle while rain tapped gently on the window. In a world where we often take instant search results for granted, turning real paper pages felt wonderfully tangible. Every penciled note left by an earlier reader was a fleeting hello across the years.",
+        "zh": "店内的时光仿佛慢了下来。一只爱打盹的小猫蜷在温暖的水壶旁，雨水轻敲着窗户。在这个我们常把即时搜索结果视为理所当然的世界里，翻动真正的纸页显得格外真实可触。前一位读者留下的每一行铅笔批注，都像是跨越岁月传来的一声短暂问候。",
+        "grammarHint": "'turning real paper pages' is the subject of 'felt wonderfully tangible'.",
+        "keyLexemeIds": ["take_for_granted", "tangible", "fleeting"]
+      },
+      {
+        "index": 3,
+        "en": "By the time the clouds cleared, we had spent two peaceful hours immersed in travel journals and old sea maps. Stepping back into the afternoon sun with two secondhand treasures under our arms, we realized that patience almost always pays off—especially when curiosity holds the compass.",
+        "zh": "等到云开雾散时，我们已经在游记和旧航海图里安静地沉浸了整整两个小时。腋下夹着两本二手宝贝重新步入午后阳光时，我们意识到，耐心几乎总会带来回报——尤其是当好奇心掌舵罗盘的时候。",
+        "grammarHint": "'By the time the clouds cleared' means 'when the rain finally stopped and the sky opened up'.",
+        "keyLexemeIds": ["immerse", "pay_off"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_b1_shop_1",
+        "type": "mcq",
+        "question": "How were the shelves inside the blue bookshop organized?",
+        "options": [
+          "By the weekly bestseller rankings",
+          "By mood and theme with handwritten hints",
+          "Strictly in alphabetical order by author",
+          "By digital QR codes linked to phone maps"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paragraph 2 says the shelves were 'carefully curated by mood rather than sales rank' with handwritten notes."
+      },
+      {
+        "id": "q_b1_shop_2",
+        "type": "tf",
+        "question": "True or False: The narrator found the bookshop by following a popular online map app.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 1,
+        "explanation": "False — they stumbled upon it off the beaten path, and it 'never showed up on any phone map'."
+      },
+      {
+        "id": "q_b1_shop_3",
+        "type": "cloze",
+        "question": "选词填空：In a world where we often ______ instant search results ______, turning real paper pages felt tangible.",
+        "options": ["boil ... down", "take ... for granted", "wear ... off", "cut ... corners"],
+        "correctIndex": 1,
+        "explanation": "'take ... for granted' means treating something convenient as automatic without noticing its value."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "我们意识到，耐心几乎总会带来回报——尤其是当你把好奇心当作罗盘的时候。",
+      "referenceEn": "We realized that patience almost always pays off—especially when curiosity holds the compass.",
+      "hintWords": ["patience", "pay off", "curiosity"]
+    }
+  },
+  {
+    "id": "art_b1_night_train_cafe",
+    "titleEn": "Getting the Hang of Slow Travel on the Night Train",
+    "titleZh": "在夜行火车上摸到慢旅行的门道",
+    "regionId": "harbor_town",
+    "category": "culture",
+    "cefr": "B1",
+    "topics": ["travel", "daily-life", "reflection"],
+    "sourceType": "builtin_original",
+    "licenseNote": "Neko Words Original Graded Reader",
+    "nekoIntro": "咔嗒咔嗒~我们坐上穿过星海的夜行列车啦！这篇 B1 游记里有超多实用口语短语，比如 get the hang of 和 silver lining，快上车喵！",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "The first time I boarded an overnight sleeper train, I felt clumsy and overly alert. Everything in the tiny cabin folded neatly into the wall, and it took me twenty minutes just to get the hang of pulling down the reading lamp without waking the hallway. Still, once the engine hummed to life and station lights slid past the glass, my nervous energy quickly faded.",
+        "zh": "第一次坐上跨夜卧铺火车时，我手忙脚乱又格外警觉。狭小包厢里的一切都严丝合缝地折在墙里，光是为了摸清楚怎么拉下阅读灯又不吵醒走廊，我就折腾了二十分钟。不过，一旦车头发出低沉的嗡鸣、站台灯光从窗玻璃旁滑过，我的紧张感很快就消散了。",
+        "grammarHint": "Notice 'it took me [twenty minutes] just to [get the hang of ...]' — a very natural spoken pattern.",
+        "keyLexemeIds": ["get_the_hang_of"]
+      },
+      {
+        "index": 1,
+        "en": "Halfway through the trip, thick mountain fog delayed our arrival by nearly two hours. A few passengers complained at first, yet there was a bright silver lining: the dining car stayed open late, pouring hot spiced tea while strangers traded book recommendations. Without strong phone signal in the tunnels, people stopped scrolling and actually talked.",
+        "zh": "行程过半时，浓重的山雾让列车晚点了近两个小时。起初有几位乘客抱怨起来，但这件事竟藏着意想不到的好一面：餐车延长了营业时间，倒上热腾腾的香料茶，素不相识的旅人开始互相推荐好书。隧道里手机信号不稳，大家索性放下刷屏，真正聊起了天。",
+        "grammarHint": "The colon after 'silver lining' explains the hidden upside of the delay.",
+        "keyLexemeIds": ["silver_lining"]
+      },
+      {
+        "index": 2,
+        "en": "By sunrise, I understood why night trains never disappeared even after cheap flights caught on. Flying saves hours on paper, yet rushing through airport lines often leaves you worn-out before your break even starts. Choosing a gentler pace pays off in the long run—you arrive curious, rested, and carrying a notebook full of fresh stories.",
+        "zh": "破晓时分，我终于明白为什么即便廉价航班风靡起来，夜行火车也从未消失。坐飞机在账面上确实省了几个小时，可赶机场安检往往让你假期还没开始就精疲力竭。选择更舒缓的节奏从长远来看总会带来回报——抵达时你充满好奇、精力充沛，还带着一本写满新故事的手账。",
+        "grammarHint": "'on paper' means 'in theory or by simple calculation alone'.",
+        "keyLexemeIds": ["catch_on", "worn_out", "in_the_long_run", "pay_off"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_b1_train_1",
+        "type": "mcq",
+        "question": "What was the 'silver lining' of the two-hour fog delay?",
+        "options": [
+          "Passengers received free flight upgrades",
+          "The dining car stayed open and strangers shared tea and book tips",
+          "The mobile signal became much faster in the mountains",
+          "The train arrived earlier at the final stop"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paragraph 2 highlights how the delay led to late-night tea and real conversations in the dining car."
+      },
+      {
+        "id": "q_b1_train_2",
+        "type": "tf",
+        "question": "True or False: The author argues that flying always makes travelers feel more rested than taking a night train.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 1,
+        "explanation": "False — the author notes that rushing through airport lines often leaves travelers worn-out."
+      },
+      {
+        "id": "q_b1_train_3",
+        "type": "cloze",
+        "question": "选词填空：It took me twenty minutes just to ______ pulling down the folding reading lamp.",
+        "options": ["get the hang of", "cut corners on", "wear off", "come to terms with"],
+        "correctIndex": 0,
+        "explanation": "'get the hang of' means learning the knack or right way to do something."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "选择更舒缓的节奏从长远来看总会带来回报。",
+      "referenceEn": "Choosing a gentler pace pays off in the long run.",
+      "hintWords": ["gentler pace", "pay off", "in the long run"]
+    }
+  },
+  {
+    "id": "art_b1_sleep_and_memory",
+    "titleEn": "How a Good Night's Sleep Locks In New Words",
+    "titleZh": "一夜好眠如何悄悄帮大脑锁住新单词",
+    "regionId": "tech_dome",
+    "category": "science",
+    "cefr": "B1",
+    "topics": ["science", "learning", "health"],
+    "sourceType": "builtin_original",
+    "licenseNote": "Neko Words Original Graded Reader",
+    "nekoIntro": "主人知道吗？熬夜硬背单词其实很吃亏喵！这篇流畅的 B1 科普会告诉你，睡觉时大脑正偷偷帮你整理英语记忆呢~",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "Have you ever struggled to remember a new English phrase at night, only to recognize it instantly the next morning? Scientists say this is not luck at all. While your body rests, your brain stays surprisingly active, sorting through everything you read during the day and deciding which memories to keep.",
+        "zh": "你有没有过这样的经历：晚上怎么也记不住一个新英文短语，第二天早上却一眼就认出来了？科学家表示，这绝不是运气。当你身体休息时，大脑依然出人意料地活跃，整理着你白天读过的一切，并决定保留哪些记忆。",
+        "grammarHint": "'only to recognize it' expresses a pleasant unexpected twist after struggling the night before.",
+        "keyLexemeIds": []
+      },
+      {
+        "index": 1,
+        "en": "During deep sleep, the brain replays new words and sentences in fast motion, moving them from temporary short-term storage into stable long-term networks. In this way, sleep helps anchor fresh vocabulary alongside stories, sounds, and emotions you already know. When you cut corners on rest to cram for two extra hours, you actually interrupt the exact process that makes study pay off.",
+        "zh": "在深度睡眠中，大脑会像快进回放一样重演新词和句子，把它们从临时的短期存储区转移到稳定的长期记忆网络中。通过这种方式，睡眠能把新词汇与你原本熟悉的故事、声音和情绪牢牢锚定在一起。如果你为了多突击两小时而在睡眠上偷工减料，反而打断了让学习真正见效的关键过程。",
+        "grammarHint": "Notice the parallel logic: 'moving them from [short-term storage] into [long-term networks]'.",
+        "keyLexemeIds": ["anchor", "cut_corners", "pay_off"]
+      },
+      {
+        "index": 2,
+        "en": "That is why language researchers recommend a calm routine before bed: read one engaging page at your comfort level, listen to a few clear sentences, and then close the screen. In the long run, twenty minutes of relaxed evening reading plus eight hours of solid sleep will build far more resilient memory than any midnight marathon.",
+        "zh": "正因如此，语言研究者推荐一个轻松的睡前习惯：读一页难度舒适、引人入胜的文章，听几句清晰的朗读，然后关掉屏幕。从长远来看，每晚二十分钟轻松阅读加上八小时扎实睡眠，比任何午夜马拉松式苦读都能构筑起稳固得多的记忆。",
+        "grammarHint": "'twenty minutes of ... plus eight hours of ...' acts as one compound subject for 'will build'.",
+        "keyLexemeIds": ["in_the_long_run", "resilient"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_b1_sleep_1",
+        "type": "mcq",
+        "question": "What happens to newly learned words during deep sleep?",
+        "options": [
+          "They are erased to save mental space",
+          "They are replayed and moved into stable long-term networks",
+          "They only stay in memory if you listen to audio all night",
+          "They turn into short-term memories automatically"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paragraph 2 explains that deep sleep replays new words and transfers them to stable long-term memory."
+      },
+      {
+        "id": "q_b1_sleep_2",
+        "type": "tf",
+        "question": "True or False: Skipping sleep to cram for two more hours usually improves long-term vocabulary retention.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 1,
+        "explanation": "False — cutting corners on sleep interrupts memory consolidation."
+      },
+      {
+        "id": "q_b1_sleep_3",
+        "type": "cloze",
+        "question": "选词填空：When you ______ on rest to cram late at night, you interrupt the exact process that makes study pay off.",
+        "options": ["cut corners", "catch on", "stumble upon", "pull off"],
+        "correctIndex": 0,
+        "explanation": "'cut corners' means skipping essential steps (like rest) to try to save time."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "从长远来看，睡前轻松读二十分钟加上充足睡眠，比熬夜突击更有效。",
+      "referenceEn": "In the long run, twenty minutes of relaxed reading before bed plus solid sleep works far better than midnight cramming.",
+      "hintWords": ["in the long run", "relaxed reading", "solid sleep"]
+    }
+  },
+  {
+    "id": "art_b2_healthy_friction",
+    "titleEn": "Why Your Brain Needs Healthy Friction When Reading",
+    "titleZh": "为什么大脑在阅读时需要一点“良性阻力”",
+    "regionId": "tech_dome",
+    "category": "psychology",
+    "cefr": "B2",
+    "topics": ["psychology", "learning", "science"],
+    "sourceType": "builtin_original",
+    "licenseNote": "Neko Words Original Graded Reader",
+    "nekoIntro": "叮咚~欢迎来到科技穹顶！这篇 B2 科普文章恰好聊到咱们为什么把中文翻译藏在星雾后面喵！放心读，这可是有认知心理学撑腰的秘密武器~",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "Modern apps are obsessed with removing every last bit of friction from daily life. One tap orders dinner; another tap translates an entire webpage in milliseconds. Convenience feels delightful in the moment, yet cognitive scientists warn that when it comes to deep learning, effortless shortcuts can quietly work against us.",
+        "zh": "现代应用痴迷于消除日常生活中哪怕最后一丝阻力。点一下就能叫外卖，再点一下就能在毫秒间翻译整张网页。便利在当下固然令人愉悦，但认知科学家提醒我们：一涉及深度学习，毫不费力的捷径反而可能在暗中帮倒忙。",
+        "grammarHint": "Notice 'when it comes to [deep learning]' introduces the topic, and 'work against us' means 'produce the opposite of the desired effect'.",
+        "keyLexemeIds": ["friction", "shortcut"]
+      },
+      {
+        "index": 1,
+        "en": "When a bilingual translation sits right beneath an English sentence, your visual system automatically jumps to your native language because it demands far less cognitive load. As a result, you experience the illusion of fluency—you feel like you understood the passage, even though your brain barely processed the English grammar or phrasing.",
+        "zh": "当双语译文就摆在英文句子正下方时，你的视觉系统会自动跳向母语，因为母语消耗的认知负荷要低得多。结果便是你产生了“流利错觉”——你觉得自己看懂了这段话，可实际上大脑几乎没有处理过英文的语法和措辞。",
+        "grammarHint": "Look at the cause-and-effect chain: 'because it demands far less cognitive load' → 'As a result, you experience the illusion of fluency'.",
+        "keyLexemeIds": ["cognitive_load"]
+      },
+      {
+        "index": 2,
+        "en": "The solution boils down to introducing what researchers call 'desirable difficulty'—a gentle layer of healthy friction. When a translation is veiled behind a brief pause or a deliberate press, your mind gets two precious seconds to test a guess from context. Even an imperfect guess activates semantic networks and helps anchor the new expression in long-term memory.",
+        "zh": "解决之道归根结底在于引入研究者所说的“必要难度”——一层温和的良性阻力。当译文被藏在短暂的停顿或有意识的长按动作之后，你的大脑就赢得了宝贵的两秒钟，去结合上下文尝试猜测。哪怕猜得并不完美，这个过程也能激活语义网络，把新表达牢牢锚定在长时记忆中。",
+        "grammarHint": "Break down sentence 1: 'The solution boils down to [introducing what researchers call X]'.",
+        "keyLexemeIds": ["boil_down_to", "friction", "anchor"]
+      },
+      {
+        "index": 3,
+        "en": "Over weeks of extensive reading, this tiny habit builds remarkably resilient vocabulary. Instead of memorizing isolated definitions that evaporate overnight, you meet the same phrasal verbs across essays, stories, and conversations until their meaning feels second nature. In other words, resisting the urge to peek isn't punishment—it is the exact moment real acquisition begins.",
+        "zh": "经过数周的广泛阅读，这个微小的习惯会构筑起极富韧性的词汇网络。你不再死记那些一夜之间就会蒸发的孤立释义，而是在随笔、故事和对话中一次次与相同的短语动词重逢，直到它们的含义成为你的第二天性。换句话说，克制偷看译文的冲动并不是惩罚——那恰恰是真正习得开始的瞬间。",
+        "grammarHint": "'until their meaning feels second nature' means 'until understanding them becomes completely automatic'.",
+        "keyLexemeIds": ["resilient", "second_nature"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_b2_fric_1",
+        "type": "mcq",
+        "question": "Why does placing a translation right underneath an English line cause the 'illusion of fluency'?",
+        "options": [
+          "Because translations are always inaccurate",
+          "Because the eyes jump to the native language to save cognitive load",
+          "Because English grammar cannot be translated",
+          "Because learners read too slowly when looking at two lines"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paragraph 2 explains that the native language demands far less cognitive load, so the brain skips processing English structure."
+      },
+      {
+        "id": "q_b2_fric_2",
+        "type": "tf",
+        "question": "True or False: Even an imperfect guess from context helps strengthen long-term memory.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 0,
+        "explanation": "True — paragraph 3 states that even an imperfect guess activates semantic networks and anchors the expression."
+      },
+      {
+        "id": "q_b2_fric_3",
+        "type": "cloze",
+        "question": "选词填空：The solution ______ introducing a gentle layer of healthy friction before showing the translation.",
+        "options": ["boils down to", "wears off", "takes for granted", "pulls off"],
+        "correctIndex": 0,
+        "explanation": "'boils down to' means 'the core essence of the solution is...'."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "克制偷看译文的冲动并不是惩罚——那恰恰是真正习得开始的瞬间。",
+      "referenceEn": "Resisting the urge to peek isn't punishment—it is the exact moment real acquisition begins.",
+      "hintWords": ["resist the urge", "peek", "acquisition"]
+    }
+  },
+  {
+    "id": "art_b2_indie_craft",
+    "titleEn": "How Small Studios Pull Off Compelling Worlds Without Cutting Corners",
+    "titleZh": "小团队如何在不偷工减料的情况下打造迷人的游戏世界",
+    "regionId": "tech_dome",
+    "category": "culture",
+    "cefr": "B2",
+    "topics": ["gaming", "creativity", "tech"],
+    "sourceType": "builtin_original",
+    "licenseNote": "Neko Words Original Graded Reader",
+    "nekoIntro": "哇！科技穹顶的星尘档案馆里有一篇讲独立游戏匠心的 B2 长文喵！来看看那些小而美的工作室怎么施展魔法吧~",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "Every year, blockbuster games arrive with budgets larger than Hollywood films, promising realistic oceans and hundreds of hours of content. Yet once the initial excitement wears off, players often find themselves drifting back to tiny indie titles built by two or three people. How do such small teams pull off worlds that feel so much more alive?",
+        "zh": "每年都有预算比好莱坞大片还庞大的 3A 游戏登场，承诺带来逼真的海洋和数百小时的内容。然而，一旦最初的兴奋感逐渐消退，玩家们往往会不知不觉地回到那些只由两三个人做出来的独立小游戏里。如此袖珍的团队究竟是怎么打造出显得鲜活得多的世界的？",
+        "grammarHint": "'once [the initial excitement wears off]' sets the time condition; 'find themselves drifting back to' describes returning almost unconsciously.",
+        "keyLexemeIds": ["wear_off", "pull_off"]
+      },
+      {
+        "index": 1,
+        "en": "Part of the answer lies in constraint. Because indie developers cannot afford to chase every passing trend, they refuse to cut corners on the single mechanic that defines their game. A crisp pixel sprite that reacts with genuine personality can create a more compelling bond than a hyper-detailed model reciting robotic lines.",
+        "zh": "答案的一部分藏在“限制”之中。正因为独立开发者负担不起追逐每一个短暂风口的成本，他们才会在定义作品灵魂的核心机制上绝不偷工减料。一个自带鲜活个性的精致像素小人，往往能比一个念着机械台词的超写实模型建立起更有吸引力的情感羁绊。",
+        "grammarHint": "Notice the comparison: 'A crisp pixel sprite [that reacts ...] can create a more compelling bond than [a hyper-detailed model reciting ...]'.",
+        "keyLexemeIds": ["cut_corners", "compelling"]
+      },
+      {
+        "index": 2,
+        "en": "Players are also sharper than studios sometimes assume—they immediately read between the lines of a game's design. When a small studio hides thoughtful jokes in item descriptions or rewards curiosity with an unexpected side room, that warmth becomes tangible. In the long run, love for the craft always shines through the pixels.",
+        "zh": "玩家其实比游戏公司有时以为的更敏锐——他们能瞬间读懂设计背后的潜台词。当小团队在道具说明里埋下巧思笑话，或者用一间意想不到的隐藏房间奖励好奇心时，那份温度便变得触手可及。从长远来看，对作品的热爱总会透过像素闪闪发光。",
+        "grammarHint": "'shines through' means 'becomes unmistakably visible beneath the surface'.",
+        "keyLexemeIds": ["read_between_the_lines", "tangible", "in_the_long_run"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_b2_indie_1",
+        "type": "mcq",
+        "question": "According to the passage, why do constraints often help indie studios?",
+        "options": [
+          "Constraints force them to focus deeply on their core mechanic without cutting corners",
+          "Constraints allow them to hire bigger marketing teams",
+          "Constraints make players expect lower quality",
+          "Constraints let them copy blockbuster graphics faster"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paragraph 2 explains that because they cannot chase every trend, they refuse to cut corners on the defining mechanic."
+      },
+      {
+        "id": "q_b2_indie_2",
+        "type": "tf",
+        "question": "True or False: The author believes hyper-detailed graphics automatically create stronger emotional bonds than pixel sprites.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 1,
+        "explanation": "False — an expressive pixel sprite with personality can beat a hyper-detailed model with robotic lines."
+      },
+      {
+        "id": "q_b2_indie_3",
+        "type": "cloze",
+        "question": "选词填空：Yet once the initial excitement ______, players often drift back to cozy indie games.",
+        "options": ["wears off", "catches on", "boils down", "pays off"],
+        "correctIndex": 0,
+        "explanation": "'wear off' means a feeling or novelty gradually fades away."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "一个自带鲜活个性的精致像素小人，往往能建立起极具吸引力的情感羁绊。",
+      "referenceEn": "A crisp pixel sprite with genuine personality can create a compelling emotional bond.",
+      "hintWords": ["pixel sprite", "genuine personality", "compelling"]
+    }
+  },
+  {
+    "id": "art_b2_deep_sea_light",
+    "titleEn": "Living Lanterns of the Midnight Ocean",
+    "titleZh": "午夜深海里的“活体灯笼”",
+    "regionId": "tech_dome",
+    "category": "science",
+    "cefr": "B2",
+    "topics": ["science", "nature", "biology"],
+    "sourceType": "builtin_original",
+    "licenseNote": "Neko Words Original Graded Reader (Public Science Synthesis)",
+    "nekoIntro": "潜入 1000 米以下的午夜深海喵！这篇 B2 海洋科普读起来非常顺畅，看看没有阳光的世界里，深海生物怎么自己点亮星光~",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "Less than two hundred meters below the ocean surface, sunlight fades to a dim blue twilight, and below one thousand meters, total darkness takes over. On land, we take daylight for granted as the default backdrop of life. In the deep sea, however, nearly three-quarters of all creatures generate their own light through a chemical reaction called bioluminescence.",
+        "zh": "在海面以下不到两百米处，阳光便褪成了幽暗的蓝紫色微光；而到了一千米以下，彻底的黑暗主宰一切。在陆地上，我们把日光视为生命理所当然的默认背景。然而在深海中，近四分之三的生物都会通过一种名为“生物发光”的化学反应自行发光。",
+        "grammarHint": "'takes over' means 'completely replaces or gains control of the environment'.",
+        "keyLexemeIds": ["take_for_granted"]
+      },
+      {
+        "index": 1,
+        "en": "Most deep-sea light shines in cool shades of blue and green because those wavelengths travel farthest through water. Scientists used to assume this glow served only to attract prey, yet closer observation revealed far more nuanced uses. Some squid release a sudden cloud of glowing ink to confuse hunters, while tiny fish line their bellies with soft light so they blend cleanly into the faint glow from above.",
+        "zh": "大多数深海之光都呈现清冷的蓝绿色调，因为这些波长的光线在水中传得最远。科学家过去常以为这种光芒只用来引诱猎物，但更细致的观察揭示出丰富细腻得多的用途。有些鱿鱼会突然喷出一团发光墨汁来迷惑捕食者，而一些小鱼则在腹部排布柔和微光，使自己与上方透下的微弱光线融为一体。",
+        "grammarHint": "Notice 'used to assume X, yet closer observation revealed Y' — a classic science-writing contrast structure.",
+        "keyLexemeIds": ["nuance"]
+      },
+      {
+        "index": 2,
+        "en": "Designing cameras gentle enough to film these fragile worlds has never been easy, since bright floodlights instantly frighten deep-sea life away. Only recently did marine engineers pull off ultra-sensitive low-light lenses that let researchers watch animals behave naturally in the dark. Every expedition reminds us that Earth still holds vast frontiers off the beaten path—right beneath the waves.",
+        "zh": "设计出足够温和、能拍摄这些脆弱世界的相机从来都不是易事，因为刺眼的探照灯会瞬间吓跑深海生物。直到最近，海洋工程师才成功打造出超高灵敏度的微光镜头，让研究者得以在黑暗中观察动物的自然行为。每一次科考都在提醒我们，地球依然藏着广袤而人迹罕至的新边疆——就在海浪之下。",
+        "grammarHint": "Notice the inversion in sentence 2: 'Only recently did marine engineers pull off...' emphasizes how new this breakthrough is.",
+        "keyLexemeIds": ["pull_off", "off_the_beaten_path"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_b2_sea_1",
+        "type": "mcq",
+        "question": "Why is most deep-sea bioluminescence blue or green?",
+        "options": [
+          "Because fish prefer the look of blue light",
+          "Because blue and green wavelengths travel the farthest underwater",
+          "Because red light is too hot for deep water",
+          "Because ocean salt turns all light blue"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paragraph 2 states that blue and green wavelengths travel farthest through water."
+      },
+      {
+        "id": "q_b2_sea_2",
+        "type": "tf",
+        "question": "True or False: Deep-sea animals only use their glow to attract prey.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 1,
+        "explanation": "False — they also use it to confuse predators (glowing ink) and camouflage their bellies."
+      },
+      {
+        "id": "q_b2_sea_3",
+        "type": "cloze",
+        "question": "选词填空：Only recently did marine engineers ______ ultra-sensitive lenses to film deep-sea life naturally.",
+        "options": ["pull off", "wear off", "boil down to", "cut corners"],
+        "correctIndex": 0,
+        "explanation": "'pull off' means successfully accomplishing something technically difficult."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "科学家过去以为这种光芒只用来吸引猎物，但更细致的观察揭示出细腻得多的用途。",
+      "referenceEn": "Scientists used to assume this glow served only to attract prey, yet closer observation revealed far more nuanced uses.",
+      "hintWords": ["used to assume", "attract prey", "nuanced"]
+    }
+  },
+  {
+    "id": "art_b2_third_places",
+    "titleEn": "Why Neighborhood Libraries and Cafes Matter More Than Ever",
+    "titleZh": "为什么社区图书馆与小咖啡馆比以往任何时候都重要",
+    "regionId": "harbor_town",
+    "category": "culture",
+    "cefr": "B2",
+    "topics": ["culture", "society", "urban-life"],
+    "sourceType": "builtin_original",
+    "licenseNote": "Neko Words Original Graded Reader",
+    "nekoIntro": "主人喜欢在咖啡馆还是图书馆看书喵？这篇 B2 文化随笔聊到一个超有意思的社会学概念——“第三空间（Third Places）”！",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "Sociologists use the phrase 'third place' to describe the informal gathering spots outside home (the first place) and work or school (the second place). Think of a neighborhood library, a quiet corner cafe, or a community bookstore where nobody rushes you out the door. For generations, these spaces quietly held cities together.",
+        "zh": "社会学家用“第三空间”来形容家（第一空间）和工作/学校（第二空间）之外的非正式聚会场所。想想社区图书馆、安静的街角咖啡馆，或是没人催你离开的社区书店。几代人以来，正是这些空间在悄无声息地维系着城市的温度。",
+        "grammarHint": "'held cities together' is a warm idiom meaning 'kept communities connected and unified'.",
+        "keyLexemeIds": []
+      },
+      {
+        "index": 1,
+        "en": "Over the past decade, remote work and food delivery have made staying indoors easier than ever. Online chats are ubiquitous now, yet staring at a screen rarely replaces the calm comfort of sitting beside other people who are also reading, sketching, or sipping tea. Even without speaking a single word, sharing a warm room lowers stress and makes daily life feel more tangible.",
+        "zh": "过去十年里，远程办公和外卖让宅在室内变得前所未有的轻松。线上聊天如今无处不在，可盯着屏幕很少能替代坐在其他也在读书、速写或喝茶的人身旁那种安宁的舒适感。哪怕一句话不说，共享一间温暖的屋子也能缓解压力，让日常生活显得更真实可触。",
+        "grammarHint": "'Even without speaking a single word, [sharing a warm room] lowers ... and makes ...' — clean parallel verbs.",
+        "keyLexemeIds": ["ubiquitous", "tangible"]
+      },
+      {
+        "index": 2,
+        "en": "Encouragingly, a quiet revival is starting to catch on among young readers. Silent reading nights, weekend board-game clubs, and late-night libraries are drawing crowds who simply want a low-pressure place to belong. In the end, a healthy city boils down to more than fast highways—it needs cozy rooms where curiosity and friendship can stumble upon each other.",
+        "zh": "令人欣慰的是，一股安静的复兴潮流正开始在年轻读者中流行起来。静默阅读之夜、周末桌游社和深夜图书馆吸引了大批只想找个无压力归属地的人群。归根结底，一座健康的城市远不只是四通八达的快速路——它需要温馨的房间，让好奇心与友谊得以不期而遇。",
+        "grammarHint": "'more than [fast highways]' sets up the contrast before the dash.",
+        "keyLexemeIds": ["catch_on", "boil_down_to", "stumble_upon"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_b2_third_1",
+        "type": "mcq",
+        "question": "In sociology, what is a 'third place'?",
+        "options": [
+          "An online group chat for coworkers",
+          "An informal community space outside home and work/school",
+          "A fast highway connecting two neighborhoods",
+          "A private home office for remote workers"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paragraph 1 defines third places as informal gathering spots outside home and work/school."
+      },
+      {
+        "id": "q_b2_third_2",
+        "type": "tf",
+        "question": "True or False: Sitting quietly in the same room with other readers can lower stress even without talking.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 0,
+        "explanation": "True — paragraph 2 specifically notes that sharing a warm room lowers stress even without speaking."
+      },
+      {
+        "id": "q_b2_third_3",
+        "type": "cloze",
+        "question": "选词填空：Silent reading nights are starting to ______ among young readers looking for low-pressure spaces.",
+        "options": ["catch on", "wear off", "cut corners", "take for granted"],
+        "correctIndex": 0,
+        "explanation": "'catch on' means to become popular or widely adopted."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "线上聊天如今无处不在，但盯着屏幕很难替代和他人同处一室安静读书的舒适感。",
+      "referenceEn": "Online chats are ubiquitous now, yet staring at a screen rarely replaces the comfort of reading quietly alongside others.",
+      "hintWords": ["ubiquitous", "staring at", "replace"]
+    }
+  },
+  {
+    "id": "art_b2_decision_fatigue",
+    "titleEn": "How Tiny Daily Choices Drain Your Afternoon Energy",
+    "titleZh": "微小的日常选择如何悄悄耗空你下午的精力",
+    "regionId": "tech_dome",
+    "category": "psychology",
+    "cefr": "B2",
+    "topics": ["psychology", "productivity", "habits"],
+    "sourceType": "builtin_original",
+    "licenseNote": "Neko Words Original Graded Reader",
+    "nekoIntro": "是不是有时候明明没干体力活，到下午却觉得脑袋空空喵？这篇 B2 心理科普带你认识“决策疲劳”和省心小习惯！",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "Have you ever reached five o'clock feeling completely worn-out even though you spent the entire day sitting at a desk? Psychologists point to a quiet culprit called decision fatigue. Every small choice—what to eat, which message to answer first, which article to click—uses a drop of the same limited mental fuel.",
+        "zh": "你有没有过这样的体验：明明一整天都坐在书桌前，一到下午五点却感觉精疲力竭？心理学家指向一个悄无声息的元凶——“决策疲劳”。每一个微小选择——吃什么、先回哪条消息、点开哪篇文章——都会消耗一滴同样有限的脑力燃料。",
+        "grammarHint": "'point to [a quiet culprit]' means 'identify the hidden cause behind a problem'.",
+        "keyLexemeIds": ["worn_out"]
+      },
+      {
+        "index": 1,
+        "en": "When cognitive load piles up, the brain begins looking for mental shortcuts. By evening, instead of picking up a compelling book you genuinely wanted to read, you default to endless short videos simply because they require zero decision-making. It is rarely a lack of willpower; it is an exhausted battery asking for the lowest-effort option.",
+        "zh": "当认知负荷不断堆积，大脑就会开始寻找思维捷径。到了晚上，你不再翻开那本真心想读的精彩好书，而是默认刷起没完没了的短视频，仅仅因为刷视频不需要做任何决策。这很少是因为缺乏意志力；只是耗尽电量的电池在索要最省力的选项。",
+        "grammarHint": "'default to X' is a crisp modern verb meaning 'fall back automatically on X when you don't actively choose'.",
+        "keyLexemeIds": ["cognitive_load", "shortcut", "compelling"]
+      },
+      {
+        "index": 2,
+        "en": "The practical fix boils down to shrinking trivial choices ahead of time. Pick tomorrow's reading passage before you close your laptop, or keep a curated shortlist of three go-to articles waiting on your desk. Once a simple cue becomes second nature, you save your best focus for thinking, creating, and enjoying a good story.",
+        "zh": "实用的解决之道归根结底在于提前缩减琐碎选择。合上电脑前就挑好明天要读的文章，或者在桌上留一份精心挑选的 3 篇常备书单。一旦这个小提示成为第二天性，你就能把最宝贵的专注力留给思考、创造和享受一个好故事。",
+        "grammarHint": "'go-to' as an adjective means 'reliable favorite that you can turn to immediately'.",
+        "keyLexemeIds": ["boil_down_to", "curate", "second_nature"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_b2_dec_1",
+        "type": "mcq",
+        "question": "Why do tired people often default to short videos in the evening?",
+        "options": [
+          "Because short videos always require more willpower",
+          "Because an exhausted brain seeks options that require zero decision-making",
+          "Because books cannot be read after five o'clock",
+          "Because people hate compelling stories"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paragraph 2 explains that high cognitive load makes the brain default to zero-decision entertainment."
+      },
+      {
+        "id": "q_b2_dec_2",
+        "type": "tf",
+        "question": "True or False: Choosing tomorrow's reading article ahead of time helps reduce decision fatigue.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 0,
+        "explanation": "True — shrinking trivial choices in advance saves mental fuel for actual reading."
+      },
+      {
+        "id": "q_b2_dec_3",
+        "type": "cloze",
+        "question": "选词填空：Once a simple reading cue becomes ______, you save your best focus for enjoying the story.",
+        "options": ["second nature", "silver lining", "cognitive load", "detour"],
+        "correctIndex": 0,
+        "explanation": "'second nature' describes an automatic habit that feels effortless."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "这很少是因为缺乏意志力，而是因为大脑在寻求最省力的捷径。",
+      "referenceEn": "It is rarely a lack of willpower; it is an exhausted brain looking for the easiest shortcut.",
+      "hintWords": ["lack of willpower", "shortcut"]
+    }
+  },
+  {
+    "id": "art_b2_ohenry_leaf_modern",
+    "titleEn": "The Last Leaf on the Brick Wall (Classic Adaptation)",
+    "titleZh": "砖墙上的最后一片叶子（公版名篇 B2 改编）",
+    "regionId": "classic_manor",
+    "category": "story",
+    "cefr": "B2",
+    "topics": ["story", "classic", "warmth"],
+    "sourceType": "builtin_pd",
+    "licenseNote": "Adapted from O. Henry's Public Domain short story 'The Last Leaf' (1907) for B2 learners",
+    "nekoIntro": "欧·亨利的经典公版短篇《最后一片叶子》来啦！我把生僻古旧词改写成了顺滑的 B2 现代叙事，既保留温暖反转又读起来超舒服喵~",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "In a small brick neighborhood filled with young painters, a fierce November chill swept through the narrow streets. Johnsy, a quiet artist from California, caught a severe fever and lay pale beside her window, staring at an old ivy vine climbing the opposite brick wall. As autumn winds stripped the vine bare, a strange thought anchored itself in her mind: when the final leaf fell, she would lose the strength to recover.",
+        "zh": "在一个住满年轻画家的红砖街区里，十一月凛冽的寒流席卷了狭窄街道。来自加州的安静画师琼西发了高烧，脸色苍白地躺在窗边，凝视着对面砖墙上一株攀爬的老常春藤。秋风把藤蔓吹得光秃秃的，一个奇异的念头在她脑海里扎了根：等最后一片叶子落下时，她就会失去康复的力气。",
+        "grammarHint": "'stripped the vine bare' means 'blew all the leaves off the vine until nothing remained'.",
+        "keyLexemeIds": ["anchor"]
+      },
+      {
+        "index": 1,
+        "en": "Her roommate Sue refused to let despair win, yet she could barely hide her worry when she spoke to old Behrman downstairs. Behrman was a grumpy sixty-year-old painter who had talked for forty years about painting a masterpiece but never started. When he heard Johnsy's fragile fancy, he frowned deeply—anyone reading between the lines of his gruff complaints could tell how fiercely he cared about the two young women upstairs.",
+        "zh": "室友苏不肯让绝望得逞，可下楼向老贝尔曼倾诉时却几乎藏不住担忧。贝尔曼是个脾气倔强的六十岁老画家，四十年来一直念叨着要画一幅杰作，却从未动笔。听完琼西脆弱的胡思乱想，他深深皱起眉头——任何能读懂他粗声粗气抱怨背后潜台词的人，都看得出他多么深切地牵挂着楼上那两位年轻姑娘。",
+        "grammarHint": "Notice the contrast between 'gruff complaints' on the surface and 'how fiercely he cared' underneath.",
+        "keyLexemeIds": ["read_between_the_lines"]
+      },
+      {
+        "index": 2,
+        "en": "That night, sleet and howling wind battered the glass until dawn. When Sue nervously raised the shade the next morning, a single dark-green leaf still clung bravely to the wet brick wall. Seeing that resilient tiny leaf survive the storm sparked a sudden shift inside Johnsy; she asked for warm soup and a mirror, ready to fight again. Only days later did Sue unravel the quiet secret: the real leaf had blown away in the night, and old Behrman had climbed a ladder in the freezing rain to paint his true masterpiece onto the brick.",
+        "zh": "那天夜里，雨夹雪和呼啸的狂风一直拍打着窗玻璃直到天明。次日清晨苏紧张地拉起窗帘，只见一片深绿色的叶子依然勇敢地紧贴在湿漉漉的砖墙上。看见那片顽强的小叶子熬过了风暴，琼西内心骤然燃起转机；她要了热汤和镜子，准备好重新振作。直到几天后苏才解开了那个无声的秘密：真正的叶子早在夜里被吹走了，是老贝尔曼在冰雨中爬上梯子，把一生真正的杰作画在了砖墙上。",
+        "grammarHint": "Look at the dramatic reveal with 'Only days later did Sue unravel...'.",
+        "keyLexemeIds": ["resilient", "unravel"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_b2_leaf_1",
+        "type": "mcq",
+        "question": "Why did the last leaf stay on the wall after the freezing storm?",
+        "options": [
+          "Because the ivy vine was unusually strong",
+          "Because old Behrman secretly painted it onto the brick wall in the rain",
+          "Because Sue glued a paper leaf to the window",
+          "Because the storm never reached their street"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paragraph 3 reveals that Behrman climbed a ladder in the storm to paint the leaf on the wall."
+      },
+      {
+        "id": "q_b2_leaf_2",
+        "type": "tf",
+        "question": "True or False: Seeing the leaf survive the storm gave Johnsy the courage to recover.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 0,
+        "explanation": "True — seeing that resilient leaf sparked a sudden shift and made her ask for soup and fight again."
+      },
+      {
+        "id": "q_b2_leaf_3",
+        "type": "cloze",
+        "question": "选词填空：Only days later did Sue ______ the quiet secret behind the painted leaf.",
+        "options": ["unravel", "curate", "wear off", "cut corners"],
+        "correctIndex": 0,
+        "explanation": "'unravel' means to uncover or solve a mystery step by step."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "任何读懂他粗声抱怨背后潜台词的人，都看得出他多么关心她们。",
+      "referenceEn": "Anyone reading between the lines of his gruff complaints could tell how deeply he cared about them.",
+      "hintWords": ["read between the lines", "complaints", "cared about"]
+    }
+  },
+  {
+    "id": "art_b2_space_voyager",
+    "titleEn": "The Golden Record: Sending Earth's Voices Beyond the Stars",
+    "titleZh": "金唱片：把地球的声音寄往群星之外",
+    "regionId": "tech_dome",
+    "category": "science",
+    "cefr": "B2",
+    "topics": ["space", "science", "history"],
+    "sourceType": "builtin_original",
+    "licenseNote": "Neko Words Original Graded Reader (Public Space History Synthesis)",
+    "nekoIntro": "哇！宇宙探险时间到喵！1977 年飞向星海的旅行者号带着一张给外星文明的“地球歌单”，快来看看科学家怎么策展这份浪漫礼物~",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "In 1977, NASA launched two twin spacecraft—Voyager 1 and Voyager 2—to explore the giant outer planets and eventually drift into interstellar space. Attached to each probe was a gold-plated copper disc known as the Golden Record. If any distant civilization ever stumbles upon the spacecraft millions of years from now, the disc will serve as humanity's time capsule.",
+        "zh": "1977 年，NASA 发射了“旅行者 1 号”和“旅行者 2 号”这对双子探测器，去探索气态巨行星并最终漂向星际空间。每艘探测器外壁都固定着一张镀金铜盘，被称为“旅行者金唱片”。如果数百万年后某个遥远文明偶然撞见这艘飞船，这张唱片将成为人类的时间胶囊。",
+        "grammarHint": "'Attached to each probe was [a gold-plated copper disc...]' uses front-loaded description for vivid focus.",
+        "keyLexemeIds": ["stumble_upon"]
+      },
+      {
+        "index": 1,
+        "en": "Astronomer Carl Sagan and a small committee had just a few weeks to curate the entire portrait of Earth. They packed in spoken greetings in fifty-five languages, whale songs, rainfall, laughter, and ninety minutes of compelling music ranging from Bach to folk melodies across six continents. Rather than boasting about power, the team chose everyday sounds that people usually take for granted.",
+        "zh": "天文学家卡尔·萨根和一个小委员会只有几周时间来策展整幅地球肖像。他们装进了五十五种语言的口语问候、鲸歌、雨声、笑声，以及横跨六大洲、从巴赫到民间旋律的九十分钟动人乐曲。团队没有炫耀武力与强权，而是选择了人类平时往往视为理所当然的日常之声。",
+        "grammarHint": "Notice 'Rather than [boasting about power], the team chose [everyday sounds that...]'.",
+        "keyLexemeIds": ["curate", "compelling", "take_for_granted"]
+      },
+      {
+        "index": 2,
+        "en": "Today, Voyager 1 has crossed the threshold of our solar system and sails more than twenty-four billion kilometers from home. Its radio signal takes over twenty-two hours just to reach Earth, yet the craft remains remarkably resilient against the freezing void. Even if no alien listener ever plays the record, the project succeeded in a quieter way: it invited humanity to imagine ourselves as one shared crew.",
+        "zh": "如今，“旅行者 1 号”已经跨过太阳系的门槛，在距离家园超过两百四十亿公里的深空中航行。它的无线电信号单程传回地球就要二十二个多小时，但这艘飞船在冰冷虚空中依然展现出惊人的韧性。哪怕永远没有外星听众播放这张唱片，这个项目也以更安静的方式成功了：它邀请全人类把自己想象成同一艘星舰上的旅伴。",
+        "grammarHint": "'Even if [no alien listener ever plays it], the project succeeded in a quieter way: ...'",
+        "keyLexemeIds": ["threshold", "resilient"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_b2_voy_1",
+        "type": "mcq",
+        "question": "What kind of audio did Carl Sagan's team choose for the Golden Record?",
+        "options": [
+          "Only speeches by famous political leaders",
+          "Greetings in 55 languages, music, and everyday sounds like rain and laughter",
+          "Detailed blueprints of modern weapons",
+          "Only classical European symphonies"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paragraph 2 lists 55-language greetings, whale songs, rainfall, laughter, and global music."
+      },
+      {
+        "id": "q_b2_voy_2",
+        "type": "tf",
+        "question": "True or False: Voyager 1's radio signal reaches Earth in just a few seconds today.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 1,
+        "explanation": "False — it takes over twenty-two hours for the signal to reach Earth."
+      },
+      {
+        "id": "q_b2_voy_3",
+        "type": "cloze",
+        "question": "选词填空：Carl Sagan's committee had only a few weeks to ______ an entire portrait of Earth.",
+        "options": ["curate", "unravel", "detour", "wear off"],
+        "correctIndex": 0,
+        "explanation": "'curate' means carefully selecting and organizing a meaningful collection."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "团队没有炫耀力量，而是挑选了人们平时视为理所当然的日常之声。",
+      "referenceEn": "Rather than boasting about power, the team chose everyday sounds that people usually take for granted.",
+      "hintWords": ["rather than", "everyday sounds", "take for granted"]
+    }
+  },
+  {
+    "id": "art_c1_art_of_serendipity",
+    "titleEn": "In Defense of Wandering Through Uncharted Books",
+    "titleZh": "为在未知书海中漫游辩护",
+    "regionId": "classic_manor",
+    "category": "culture",
+    "cefr": "C1",
+    "topics": ["culture", "literature", "philosophy"],
+    "sourceType": "builtin_original",
+    "licenseNote": "Neko Words Original Graded Reader",
+    "nekoIntro": "哇哦，主人要挑战古典庄园的 C1 深度随笔啦！这片星雾里藏着不少细腻的语感表达和熟词僻义，先用“结构提示”当手电筒哦~",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "In an era engineered for predictive accuracy, serendipity has quietly become an endangered experience. Recommendation engines curate our feeds with uncanny precision, shielding us from boredom yet simultaneously narrowing the horizon of what we might ever stumble upon. What we gain in efficiency, we subtly forfeit in surprise.",
+        "zh": "在一个为精准预测而精心设计的时代里，不期而遇的惊喜正悄然沦为一种濒危体验。推荐引擎以近乎惊人的准确度策展着我们的信息流，替我们挡去了无聊，却也同时收窄了我们可能偶然撞见的世界地平线。我们在效率上赢得的一切，都在不知不觉中以惊喜作为代价拱手相让。",
+        "grammarHint": "Notice the parallel structure in the last sentence: 'What we gain in X, we subtly forfeit in Y' (forfeit = give up).",
+        "keyLexemeIds": ["serendipity", "curate", "stumble_upon"]
+      },
+      {
+        "index": 1,
+        "en": "Reading in a second language amplifies this tension. Many learners hesitate to step into authentic essays or literary fiction until they feel fully prepared, waiting for a mythical day when zero unfamiliar words remain. Yet fluency rarely arrives before courage; rather, readers must first come to terms with living inside partial understanding.",
+        "zh": "用第二语言阅读会进一步放大这种张力。许多学习者在感觉自己“万事俱备”之前，总是犹豫着不敢踏入地道随笔或文学作品的大门，苦苦等待着那个一个生词也没有的神话般的日子。然而，流利很少走在勇气前面；相反，读者必须先学会与“不完全理解”的状态和平共处。",
+        "grammarHint": "The semicolon + 'rather' introduces a sharp corrective contrast.",
+        "keyLexemeIds": ["come_to_terms_with"]
+      },
+      {
+        "index": 2,
+        "en": "There is a quiet exhilaration in pausing to unravel a tangled paragraph on your own terms. When you trace how a writer bends an ordinary verb into a fresh metaphor, you begin to perceive nuances of irony, warmth, or restraint that any rapid summary would inevitably flatten. Language stops behaving like a code to decode and starts feeling like a landscape to inhabit.",
+        "zh": "按自己的节奏停下来，亲手解开一个错综复杂的段落，其中藏着一种安静的雀跃。当你顺着线索看清作者如何把一个寻常动词弯折成新鲜隐喻时，你便开始察觉反讽、温情或克制等细微层次——而任何速成摘要都会不可避免地将这些韵味抹平。语言不再像一串等待破译的密码，而开始变得像一片可以栖居的风景。",
+        "grammarHint": "Focus on the final metaphor pair: 'stops behaving like [a code to decode]' vs 'starts feeling like [a landscape to inhabit]'.",
+        "keyLexemeIds": ["unravel", "nuance"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_c1_ser_1",
+        "type": "mcq",
+        "question": "What trade-off do hyper-accurate recommendation engines create?",
+        "options": [
+          "They increase efficiency while quietly shrinking room for unexpected discovery",
+          "They make users read far more physical books",
+          "They remove all unfamiliar words from essays",
+          "They eliminate boredom without any downside"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paragraph 1 argues: 'What we gain in efficiency, we subtly forfeit in surprise.'"
+      },
+      {
+        "id": "q_c1_ser_2",
+        "type": "tf",
+        "question": "True or False: The author advises learners to wait until zero unfamiliar words remain before reading authentic essays.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 1,
+        "explanation": "False — fluency rarely arrives before courage; readers must come to terms with partial understanding."
+      },
+      {
+        "id": "q_c1_ser_3",
+        "type": "cloze",
+        "question": "选词填空：Readers must first ______ living inside partial understanding rather than waiting for perfection.",
+        "options": ["come to terms with", "cut corners on", "wear off", "pay off"],
+        "correctIndex": 0,
+        "explanation": "'come to terms with' means gradually accepting an uncomfortable or unfamiliar reality."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "流利很少走在勇气前面；相反，读者必须先学会与不完全理解和平共处。",
+      "referenceEn": "Fluency rarely arrives before courage; rather, readers must first come to terms with partial understanding.",
+      "hintWords": ["courage", "come to terms with", "partial understanding"]
+    }
+  },
+  {
+    "id": "art_c1_quiet_threshold",
+    "titleEn": "Crossing the Quiet Threshold of Second-Language Intuition",
+    "titleZh": "跨越第二语言直觉的无声门槛",
+    "regionId": "classic_manor",
+    "category": "psychology",
+    "cefr": "C1",
+    "topics": ["linguistics", "cognition", "essay"],
+    "sourceType": "builtin_original",
+    "licenseNote": "Neko Words Original Graded Reader",
+    "nekoIntro": "这篇 C1 压轴随笔藏在古典庄园最高处的观星塔里喵！零偷看拿下它就是顶级星语探险家啦！",
+    "paragraphs": [
+      {
+        "index": 0,
+        "en": "Instant translation tools have become so ubiquitous that many people wonder whether learning another language deeply still matters. Yet anyone who has ever read between the lines of a foreign novel knows that meaning is rarely a neat cargo transferred intact from one dictionary to another. Tone, rhythm, and cultural memory cling to the original phrasing.",
+        "zh": "即时翻译工具如今已经无处不在，以至于许多人开始怀疑深入学习一门外语是否还有意义。然而，任何曾体会过外文小说字里行间潜台词的人都清楚，意义绝非一件能从一本词典完好无损搬运到另一本词典的规整货物。语气、节奏与文化记忆紧紧依附在原始措辞之上。",
+        "grammarHint": "Notice the metaphor: 'meaning is rarely [a neat cargo transferred intact ...]'.",
+        "keyLexemeIds": ["ubiquitous", "read_between_the_lines"]
+      },
+      {
+        "index": 1,
+        "en": "For months, progress in extensive reading can feel strangely silent. You finish chapter after chapter without fireworks, occasionally doubting whether the hours are adding up. Then, on an unremarkable evening, you cross an invisible threshold: you laugh at an English pun before consciously translating it, realizing that the phrasing has quietly become second nature.",
+        "zh": "有好几个月，广泛阅读带来的进步可能显得出奇静默。你读完一章又一章，既没有漫天烟花，偶尔还会怀疑这些小时究竟有没有在悄悄累加。接着，在某个平平无奇的傍晚，你跨过了一道无形的门槛：你在还没来得及有意识地翻译之前，就已经为一个英文双关语笑出了声，这才恍然发觉，那些表达早已悄然成了你的第二天性。",
+        "grammarHint": "The colon after 'threshold' reveals the exact breakthrough moment.",
+        "keyLexemeIds": ["threshold", "second_nature"]
+      },
+      {
+        "index": 2,
+        "en": "Such breakthroughs never arrive through frantic cramming; they boil down to patient exposure paired with genuine curiosity. When you immerse yourself in compelling stories and give new expressions room to resurface across varied contexts, your brain weaves a resilient web of intuition that no pocket translator can ever replicate.",
+        "zh": "这样的顿悟从不会靠焦头烂额的死记硬背降临；归根结底，它源于耐心的海量输入加上发自内心的好奇。当你把自己沉浸在扣人心弦的故事里，并给新表达留出在不同语境中反复重逢的空间，你的大脑便会织就一张极富韧性的直觉之网——那是任何袖珍翻译机都永远无法复制的。",
+        "grammarHint": "Look at the closing relative clause: 'a resilient web of intuition [that no pocket translator can ever replicate]'.",
+        "keyLexemeIds": ["boil_down_to", "immerse", "compelling", "resilient"]
+      }
+    ],
+    "comprehensionQuiz": [
+      {
+        "id": "q_c1_thr_1",
+        "type": "mcq",
+        "question": "What marks crossing the 'invisible threshold' described in paragraph 2?",
+        "options": [
+          "Scoring 100% on a grammar test",
+          "Reacting naturally to an English pun before consciously translating it",
+          "Memorizing a whole dictionary from A to Z",
+          "Never seeing an unfamiliar word again"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paragraph 2 illustrates intuition as laughing at an English pun before consciously translating it."
+      },
+      {
+        "id": "q_c1_thr_2",
+        "type": "tf",
+        "question": "True or False: The author claims tone and cultural memory can always be transferred intact by instant translators.",
+        "options": ["True（正确）", "False（错误）"],
+        "correctIndex": 1,
+        "explanation": "False — tone, rhythm, and cultural memory cling to the original phrasing."
+      },
+      {
+        "id": "q_c1_thr_3",
+        "type": "cloze",
+        "question": "选词填空：On an unremarkable evening, you cross an invisible ______ and realize English phrasing feels automatic.",
+        "options": ["threshold", "detour", "shortcut", "friction"],
+        "correctIndex": 0,
+        "explanation": "'cross a threshold' means entering a brand-new stage of mastery."
+      }
+    ],
+    "translationChallenge": {
+      "direction": "zh2en",
+      "promptZh": "这样的突破归根结底源于耐心的海量输入与发自内心的好奇。",
+      "referenceEn": "Such breakthroughs boil down to patient exposure paired with genuine curiosity.",
+      "hintWords": ["breakthroughs", "boil down to", "curiosity"]
+    }
+  }
+]

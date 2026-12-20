@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "0.2.0",
+  "builtAt": "2026-12-20T10:25:05.308563+00:00",
+  "stats": {
+    "lexemeCount": 15032,
+    "lexemesByKind": {
+      "phrasal_verb": 6,
+      "idiom": 8,
+      "collocation": 3,
+      "word": 15015
+    },
+    "lexemesByCefr": {
+      "B2": 5662,
+      "C1": 3600,
+      "B1": 2934,
+      "A1": 980,
+      "A2": 1288,
+      "C2": 568
+    },
+    "exampleCount": 5444,
+    "tatoebaExamples": 5418,
+    "articleCount": 12,
+    "totalArticleWords": 2215,
+    "nekoLineCategories": 10
+  },
+  "sources": [
+    {
+      "name": "Neko Words Curated B1-C1 Seed Pack",
+      "license": "Project Original",
+      "included": true
+    },
+    {
+      "name": "ECDICT (ecdict.csv)",
+      "license": "MIT",
+      "included": true
+    },
+    {
+      "name": "CEFR-J & Octanove C1-C2 Vocabulary Profiles",
+      "license": "CC BY-SA 4.0",
+      "included": true
+    },
+    {
+      "name": "Tatoeba EN-ZH Parallel Sentences",
+      "license": "CC BY 2.0 FR",
+      "included": true
+    }
+  ]
+}
